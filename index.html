@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#070a0f" />
+  <title>霓虹湾：极速飞车 — VICE BAY SPEED</title>
+  <script type="module" crossorigin src="./assets/index-VkjNISqq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ZlKWrJEm.css">
+</head>
+<body class="is-title">
+  <div id="app">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- 极速径向速度线滤镜（氮气大喷时激活） -->
+    <div id="ui-speed-lines" class="speed-lines" aria-hidden="true"></div>
+
+    <!-- 3-2-1-GO 倒计时 -->
+    <div id="ui-countdown" class="countdown-banner" aria-hidden="true">3</div>
+
+    <!-- 顶栏赛车战术 HUD -->
+    <header class="hud-top">
+      <div class="pubg-left-panel">
+        <div class="squad-card">
+          <span class="sq-num">01</span>
+          <div class="sq-info">
+            <div class="sq-name-row"><strong>杰森 · 极速车手</strong></div>
+            <div class="sq-sub-tag" id="ui-car-paint-tag">霓虹超跑 GT · VS-86X</div>
+          </div>
+        </div>
+        <div class="micro-tools">
+          <button id="btn-camera" class="tactical-chip accent">视角:追尾</button>
+          <button id="btn-weather" class="tactical-chip">破晓</button>
+          <button id="btn-radio" class="tactical-chip">电台</button>
+          <button id="btn-screen-mode" class="tactical-chip">全屏</button>
+          <button id="btn-options" class="tactical-chip">选项</button>
+        </div>
+      </div>
+
+      <div class="pubg-compass-cluster">
+        <div class="race-scoreboard">
+          <div class="rs-cell"><span>FLYOVER</span><b id="ui-rank" class="amber">0 栋</b></div>
+          <div class="rs-sep"></div>
+          <div class="rs-cell"><span>ALT</span><b id="ui-lap">0M</b></div>
+          <div class="rs-sep"></div>
+          <div class="rs-cell"><span>TIME</span><b id="ui-race-time">00:00.0</b></div>
+        </div>
+        <div class="mission-bar race-cp-bar">
+          <div class="ms-head">
+            <span class="ms-dot"></span>
+            <span id="ui-cp-title" class="ms-title">NEXT CHECKPOINT · 弯道集气区</span>
+            <b id="ui-cp-dist" class="ms-dist">94m</b>
+          </div>
+          <div id="ui-turn-beacon" class="turn-beacon">
+            <span id="ui-turn-arrow" class="turn-arrow">▲</span>
+            <span id="ui-turn-text" class="turn-text">直行前方检查点</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pubg-right-top">
+        <div class="pubg-radar-shell">
+          <div class="pubg-radar-wrap">
+            <canvas id="minimap-canvas" width="148" height="148"></canvas>
+          </div>
+          <div class="zone-tag" id="ui-zone">霓虹湾海滨赛道</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 漂移状态 / 小喷提示横幅 -->
+    <div id="stunt-banner" class="stunt-banner"></div>
+
+    <!-- 底部中央：QQ飞车风格速度表 + 双管氮气集气槽 -->
+    <aside class="pubg-bottom-dock">
+      <div class="drive-telemetry-bar">
+        <span class="drv-badge" id="ui-gear">D1</span>
+        <strong class="drv-kmh" id="ui-kmh">0</strong>
+        <small>KM/H</small>
+        <div class="drv-rpm-track"><div class="drv-rpm-fill" id="ui-rpm"></div></div>
+        <span class="drv-state-tag" id="ui-drift">巡航</span>
+      </div>
+
+      <!-- 双管氮气集气槽 (N2O) -->
+      <div class="nitro-dock">
+        <div class="nitro-tank">
+          <div class="nitro-fill" id="ui-n2o-1"></div>
+        </div>
+        <div class="nitro-tank">
+          <div class="nitro-fill" id="ui-n2o-2"></div>
+        </div>
+        <span class="nitro-badge" id="ui-n2o-count">N2O ×0</span>
+      </div>
+    </aside>
+
+    <!-- QQ飞车手机端经典左右手触控布局 -->
+    <div id="touch-controls" class="touch-controls">
+      <!-- 左手：左转 / 右转 + 倒车 -->
+      <div class="steer-cluster">
+        <button id="tbtn-brake" class="race-btn brake-btn" type="button">倒车</button>
+        <div class="steer-pair">
+          <button id="tbtn-left" class="race-btn steer-btn" type="button">◀</button>
+          <button id="tbtn-right" class="race-btn steer-btn" type="button">▶</button>
+        </div>
+      </div>
+
+      <!-- 右手：前进(油门) + 漂移 + 氮气大喷 + 复位 -->
+      <div class="action-cluster">
+        <button id="tbtn-reset" class="race-btn sub-btn" type="button">复位</button>
+        <button id="tbtn-nitro" class="race-btn nitro-btn" type="button">
+          <strong>氮气</strong>
+          <small id="tbtn-nitro-sub">集气中</small>
+        </button>
+        <button id="tbtn-drift" class="race-btn drift-btn" type="button">
+          <strong>漂移</strong>
+          <small>DRIFT</small>
+        </button>
+        <button id="tbtn-gas" class="race-btn gas-btn" type="button">
+          <strong>前进</strong>
+          <small>GAS</small>
+        </button>
+      </div>
+    </div>
+
+    <!-- 主标题屏 -->
+    <section id="overlay-title" class="overlay title-overlay visible">
+      <div class="m-veil"></div>
+      <div class="m-title">
+        <div class="m-title-main">
+          <div class="m-eyebrow">
+            <span class="m-tag">VICE BAY · SPEED</span>
+            <span class="m-dim">5-PASS PBR · WET ASPHALT REFLECTION · 60FPS</span>
+          </div>
+          <h1 class="m-word">霓虹湾飞车</h1>
+          <div class="m-word-en">VICE BAY OVERDRIVE</div>
+          <p class="m-premise">
+            保留破晓湿润沥青镜面反射与 5-Pass PBR 电影画质 · 专为手机端打造的极速漂移竞速体验：过弯漂移集气、双管氮气大喷、落地小喷与加速带狂飙！
+          </p>
+          <div class="weather-preview-row" role="group" aria-label="天象光影预设">
+            <button class="pill-btn active" data-weather="first_light">05:42 破晓</button>
+            <button class="pill-btn" data-weather="sunset_vice">18:48 日落</button>
+            <button class="pill-btn" data-weather="rainy_saltline">22:15 暴雨</button>
+            <button class="pill-btn" data-weather="tropical_noon">12:00 正午</button>
+            <button class="pill-btn" data-weather="neon_midnight">00:30 午夜</button>
+          </div>
+          <div class="m-actions">
+            <button id="btn-start" class="btn primary">开始无尽飞跃 · 开放城市</button>
+            <button id="btn-title-landscape" class="btn" type="button">🔄 手机横屏宽银幕</button>
+            <button id="btn-open-options" class="btn">画质与涂装</button>
+          </div>
+          <p class="m-note">
+            <span>触屏：右手「前进 / 漂移 / 氮气」，左手「◀ ▶」转向与「倒车」；PC 支持 W/S 前进后退、A/D 转向、Shift 漂移、Space 氮气。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 完赛结算层 -->
+    <section id="overlay-end" class="overlay">
+      <div class="m-veil"></div>
+      <div class="card m-card m-debrief">
+        <div class="m-k">RACE FINISHED // 霓虹湾极速战报</div>
+        <h2 class="m-h" id="end-rank">第 1 名 · 车神降临</h2>
+        <div class="m-rating">
+          <span>TOTAL TIME</span>
+          <b id="end-score">01:24.5</b>
+        </div>
+        <p class="m-line" id="end-quote">最高极速 258 KM/H · 完美漂移集气</p>
+        <div class="m-actions col">
+          <button id="btn-retry" class="btn primary">再来一局</button>
+          <button id="btn-end-title" class="btn">返回主标题</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 选项与涂装抽屉 -->
+    <aside id="settings-panel" class="panel" hidden aria-label="画质与涂装设置">
+      <div class="panel-h">
+        <div class="tabs"><button class="tab active">画质与赛车涂装</button></div>
+        <button id="btn-close-options" class="btn small">关闭</button>
+      </div>
+      <div class="panel-b">
+        <h3>CAR PAINT // 赛车清漆与底盘灯</h3>
+        <div class="row">
+          <div class="garage-swatches">
+            <button class="swatch-btn active" data-paint="#b91c2e" style="--sw:#b91c2e" title="绯红星芒"></button>
+            <button class="swatch-btn" data-paint="#06b6d4" style="--sw:#06b6d4" title="日冕电光青"></button>
+            <button class="swatch-btn" data-paint="#a855f7" style="--sw:#a855f7" title="暗夜幻影紫"></button>
+            <button class="swatch-btn" data-paint="#ffd166" style="--sw:#ffd166" title="传奇鎏金"></button>
+            <button class="swatch-btn" data-paint="#10b981" style="--sw:#10b981" title="翡冷翠绿"></button>
+            <button class="swatch-btn" data-paint="#f8fafc" style="--sw:#f8fafc" title="极地珍珠白"></button>
+          </div>
+        </div>
+        <h3>GRAPHICS // 手机端画质</h3>
+        <div class="row">
+          <div class="seg" id="seg-quality">
+            <button type="button" data-quality="high" aria-pressed="true">极致高画质</button>
+            <button type="button" data-quality="balanced" aria-pressed="false">均衡流畅</button>
+          </div>
+        </div>
+        <div class="row">
+          <label>手机横屏宽银幕 WIDESCREEN</label>
+          <button id="opt-landscape" type="button" class="toggle" aria-pressed="false">
+            <span id="opt-landscape-label">关闭 OFF</span>
+          </button>
+        </div>
+        <h3>AUDIO // 引擎与电台</h3>
+        <div class="row">
+          <label for="opt-vol">主音量 MASTER VOLUME</label>
+          <div class="slider">
+            <input id="opt-vol" type="range" min="0" max="100" step="5" value="75" />
+            <output id="opt-vol-val">75%</output>
+          </div>
+        </div>
+        <div class="row">
+          <div class="seg" id="seg-radio">
+            <button type="button" data-opt-radio="vice" aria-pressed="true">SYNTH 86</button>
+            <button type="button" data-opt-radio="bass" aria-pressed="false">BASS 104</button>
+            <button type="button" data-opt-radio="salt" aria-pressed="false">SALTLINE</button>
+            <button type="button" data-opt-radio="off" aria-pressed="false">静音</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="toast" class="toast"></div>
+  </div>
+</body>
+</html>
