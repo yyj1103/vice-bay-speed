@@ -275,5 +275,31 @@
     document.body.appendChild(btn);
   })();
 </script>
+<script>
+  /* 邮箱联机桥：被邮箱页面嵌着时，每 200ms 把速度/高度/标题屏状态报给壳子，并接受开跑指令；单独打开时不工作 */
+  (function(){
+    if(window.parent===window) return;
+    var TARGET='https://mail.qixuan.ccwu.cc';
+    function state(){
+      var kmhEl=document.getElementById('ui-kmh');
+      var lapEl=document.getElementById('ui-lap');
+      var title=document.getElementById('overlay-title');
+      return {type:'vbs-state',
+        kmh: kmhEl?(parseFloat(kmhEl.textContent)||0):0,
+        alt: lapEl?(parseFloat(lapEl.textContent)||0):0,
+        titleVisible: !!title && title.classList.contains('visible')};
+    }
+    function send(){ try{window.parent.postMessage(state(),TARGET)}catch(e){} }
+    window.addEventListener('message',function(e){
+      if(e.origin!==TARGET) return;
+      var d=e.data||{};
+      if(d.type!=='vbs-cmd') return;
+      if(d.cmd==='start'){ var b=document.getElementById('btn-start'); if(b) b.click(); send(); }
+      if(d.cmd==='ping'){ send(); }
+    });
+    setInterval(send,200);
+    send();
+  })();
+</script>
 </body>
 </html>
