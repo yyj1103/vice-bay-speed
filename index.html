@@ -227,5 +227,30 @@
 
     <div id="toast" class="toast"></div>
   </div>
+<style>
+  /* 手机端界面隐藏：点右侧眼睛按钮收起顶部信息和底部仪表，触控按钮变小变淡，视野更开阔 */
+  #hud-toggle-btn{position:fixed;right:max(8px, env(safe-area-inset-right));top:50%;transform:translateY(-50%);z-index:9999;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(7,10,15,.55);color:#fff;font-size:19px;line-height:1;cursor:pointer;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);touch-action:manipulation}
+  body.hud-hidden .hud-top,body.hud-hidden .pubg-bottom-dock{opacity:0!important;pointer-events:none!important}
+  body.hud-hidden .steer-cluster{transform:scale(.78);transform-origin:bottom left;opacity:.5}
+  body.hud-hidden .action-cluster{transform:scale(.78);transform-origin:bottom right;opacity:.5}
+  .steer-cluster,.action-cluster{transition:transform .25s,opacity .25s}
+</style>
+<script>
+  (function(){
+    var btn=document.createElement('button');
+    btn.id='hud-toggle-btn';btn.type='button';btn.setAttribute('aria-label','显示/隐藏界面');
+    function apply(hidden){
+      document.body.classList.toggle('hud-hidden',hidden);
+      btn.textContent=hidden?'🙈':'👁';
+      try{localStorage.setItem('vbsHudHidden',hidden?'1':'0')}catch(e){}
+    }
+    var saved=false;
+    try{saved=localStorage.getItem('vbsHudHidden')==='1'}catch(e){}
+    apply(saved);
+    btn.addEventListener('click',function(e){e.stopPropagation();apply(!document.body.classList.contains('hud-hidden'))});
+    document.addEventListener('keydown',function(e){if(e.key==='h'||e.key==='H'){apply(!document.body.classList.contains('hud-hidden'))}});
+    document.body.appendChild(btn);
+  })();
+</script>
 </body>
 </html>
