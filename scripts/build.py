@@ -160,32 +160,62 @@ def collect_union():
     return union, successful
 
 
-def purity_check(ips):
+def load_purity_cache():
+    try:
+        prev = json.loads(JSON_PATH.read_text(encoding="utf-8"))
+        cache = prev.get("purity_cache") or {}
+        if isinstance(cache, dict):
+            return cache
+    except Exception:  # noqa: BLE001
+        pass
+    return {}
+
+
+def purity_check(ips, cache=None):
     fields = "query,proxy,hosting,isp,org,as,countryCode,city,regionName"
     url = f"{IP_API_BATCH}?fields={fields}"
+    cache = cache or {}
     results = {}
     for start in range(0, len(ips), 100):
         batch = ips[start:start + 100]
         payload = [{"query": ip} for ip in batch]
         data = None
         last_err = None
-        for attempt in range(3):
+        for attempt, delay in enumerate((5, 15, 45, 90)):
             try:
                 data = json.loads(http_post_json(url, payload, timeout=30).decode("utf-8"))
                 break
             except Exception as exc:  # noqa: BLE001
                 last_err = exc
-                time.sleep(3)
+                log(f"ip-api batch attempt {attempt + 1} failed: {exc}; retrying in {delay}s")
+                time.sleep(delay)
         if data is None:
-            fail(f"ip-api batch failed for {len(batch)} IPs: {last_err}")
+            log(f"ip-api batch unavailable ({last_err}); falling back to per-IP queries")
+            data = []
+            for ip in batch:
+                try:
+                    item = json.loads(http_get(f"http://ip-api.com/json/{ip}?fields={fields}", timeout=20).decode("utf-8"))
+                    if item.get("query"):
+                        data.append(item)
+                except Exception as exc:  # noqa: BLE001
+                    log(f"ip-api single query failed for {ip}: {exc}")
+                time.sleep(1.6)
         for item in data:
             ip = item.get("query")
             if ip:
                 results[ip] = item
-        log(f"ip-api batch {start // 100 + 1}: checked {len(batch)} IPs")
+        log(f"ip-api batch {start // 100 + 1}: checked {len(batch)} IPs, got {len(data)}")
     missing = [ip for ip in ips if ip not in results]
     if missing:
-        fail(f"ip-api returned no result for {len(missing)} IPs")
+        cached = [ip for ip in missing if ip in cache]
+        for ip in cached:
+            results[ip] = cache[ip]
+        log(f"purity: {len(cached)}/{len(missing)} missing IPs resolved from cache")
+        missing = [ip for ip in ips if ip not in results]
+    if len(missing) > max(4, len(ips) // 2):
+        fail(f"ip-api returned no result for {len(missing)} IPs and cache could not cover them")
+    if missing:
+        log(f"purity: dropping {len(missing)} unresolved IPs")
     return results
 
 
@@ -432,11 +462,29 @@ def main():
     if len(jp_candidates) < MIN_QUALIFYING:
         fail(f"JP home pool too small: {len(jp_candidates)}")
 
-    purity = purity_check([row["ip"] for row in jp_candidates])
+    purity_cache = load_purity_cache()
+    purity = purity_check([row["ip"] for row in jp_candidates], purity_cache)
+    for ip, info in purity.items():
+        purity_cache[ip] = {
+            "query": ip,
+            "proxy": bool(info.get("proxy")),
+            "hosting": bool(info.get("hosting")),
+            "isp": info.get("isp") or "",
+            "org": info.get("org") or "",
+            "countryCode": info.get("countryCode") or "",
+            "city": info.get("city") or "",
+            "regionName": info.get("regionName") or "",
+        }
+    if len(purity_cache) > 600:
+        keep = [row["ip"] for row in jp_candidates]
+        keep += [ip for ip in purity_cache if ip not in keep]
+        purity_cache = {ip: purity_cache[ip] for ip in keep[:600]}
 
     qualified = []
     for row in jp_candidates:
-        info = purity[row["ip"]]
+        info = purity.get(row["ip"])
+        if info is None:
+            continue
         if info.get("countryCode") != "JP":
             continue
         proxy = bool(info.get("proxy"))
@@ -526,6 +574,7 @@ def main():
                 }
                 for n in selected
             ],
+            "purity_cache": purity_cache,
         },
         ensure_ascii=False,
         indent=2,
@@ -563,6 +612,7 @@ def main():
                     }
                     for n in candidates
                 ],
+                "purity_cache": purity_cache,
             },
             ensure_ascii=False,
             indent=2,
@@ -592,10 +642,34 @@ def main():
                 mihomo_path.write_bytes(gzip.decompress(data))
                 mihomo_path.chmod(0o755)
             log("running live check...")
+            backup = {}
+            for path in (YAML_PATH, FALLBACK_PATH, INDEX_PATH, JSON_PATH):
+                try:
+                    backup[path] = path.read_bytes()
+                except Exception:  # noqa: BLE001
+                    backup[path] = None
             subprocess.run(
                 [sys.executable, str(REPO_ROOT / "scripts" / "livecheck.py")],
                 check=False,
             )
+            # Guard the workflow's own validate step: if the live-checked
+            # output does not pass Mihomo's config test, restore the
+            # unfiltered build so the run still publishes fresh nodes.
+            test_dir = Path("/tmp/mihomo-guard")
+            test_dir.mkdir(parents=True, exist_ok=True)
+            (test_dir / "config.yaml").write_bytes(YAML_PATH.read_bytes())
+            guard = subprocess.run(
+                [str(mihomo_path), "-t", "-d", str(test_dir), "-f", str(test_dir / "config.yaml")],
+                capture_output=True,
+                text=True,
+            )
+            if guard.returncode != 0:
+                log("live-checked output failed config test; restoring unfiltered build")
+                for path, data in backup.items():
+                    if data is not None:
+                        path.write_bytes(data)
+            else:
+                log("final config test passed")
         except Exception as exc:
             log(f"live check skipped: {exc}")
 

@@ -178,6 +178,7 @@ def main():
         "tier_b": sum(1 for n in kept_meta if n.get("tier") == "B"),
         "live_checked": True,
         "nodes": kept_meta,
+        "purity_cache": meta.get("purity_cache") or {},
     }
     SELECTED_JSON.write_text(json.dumps(selected, ensure_ascii=False, indent=1), encoding="utf-8")
 
