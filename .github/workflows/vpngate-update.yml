@@ -5,8 +5,9 @@ on:
     paths:
       - '.github/workflows/vpngate-update.yml'
       - 'scripts/build.py'
+      - 'scripts/livecheck.py'
   schedule:
-    - cron: "17 * * * *"
+    - cron: */15 * * * *"
   workflow_dispatch:
 
 permissions:
