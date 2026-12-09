@@ -149,7 +149,7 @@ def main():
                              if p in rename or p in ("自动测速", "DIRECT")]
     header = (
         "# VPNGate 日本家宽 Clash (Mihomo OpenVPN) 订阅\n"
-        f"# 生成时间: {meta.get('generated_at', '')} CST (VPNGate 接口 {meta.get('fetch_count', '')} 次取并集, "
+        f"# 生成时间: {meta.get('generated_at', '')} (VPNGate 接口 {meta.get('fetch_count', '')} 次取并集, "
         f"并集池 {meta.get('union_total', '')} 个, JP家宽池 {meta.get('jp_pool', '')} 个, "
         f"A级 {meta.get('tier_a', '')} 个 + B级 {meta.get('tier_b', '')} 个)\n"
         f"# 实测: CI 中 Mihomo 延迟测试通过 {len(keep)} 个节点 (20 秒超时), 其余候选已剔除\n"
