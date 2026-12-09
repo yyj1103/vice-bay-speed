@@ -1,0 +1,57 @@
+name: Update VPNGate JP subscription
+
+on:
+  push:
+    paths:
+      - '.github/workflows/vpngate-update.yml'
+      - 'scripts/build.py'
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vpngate-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build subscription
+        run: python scripts/build.py
+
+      - name: Download Mihomo
+        run: |
+          curl -fsSL -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz
+          gunzip -f mihomo.gz
+          chmod +x mihomo
+          ./mihomo -v
+
+      - name: Validate config with Mihomo
+        run: |
+          mkdir -p /tmp/mihomo-test
+          cp vpngate-jp-home-20.yaml /tmp/mihomo-test/config.yaml
+          ./mihomo -t -d /tmp/mihomo-test -f /tmp/mihomo-test/config.yaml
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vpngate-jp-home-20.yaml edgetunnel-jp20-fallback.txt vpngate.html selected-20.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update VPNGate JP subscription $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
