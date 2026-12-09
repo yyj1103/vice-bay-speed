@@ -100,21 +100,24 @@ def main():
         if not ready:
             log("mihomo API not ready; skipping live check")
             return 0
-        for name in names:
+        from concurrent.futures import ThreadPoolExecutor
+
+        def test_one(name):
             enc = urllib.parse.quote(name, safe="")
             try:
                 res = api(f"/proxies/{enc}/delay?timeout=20000&url="
                           + urllib.parse.quote(TEST_URL, safe=""), timeout=35)
-                ok = "delay" in res
-                delay = res.get("delay")
-            except Exception as e:
-                ok, delay = False, None
-                log(f"  {name}: FAIL {str(e)[:120]}")
-            if ok:
-                passed.append(name)
-                log(f"  {name}: OK {delay}ms")
-            if len(passed) >= TARGET:
-                break
+                return name, ("delay" in res), res.get("delay"), None
+            except Exception as e:  # noqa: BLE001
+                return name, False, None, str(e)[:120]
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for name, ok, delay, err in pool.map(test_one, names):
+                if ok:
+                    passed.append(name)
+                    log(f"  {name}: OK {delay}ms")
+                else:
+                    log(f"  {name}: FAIL {err}")
     finally:
         proc.terminate()
         logf.close()
@@ -124,8 +127,32 @@ def main():
         log("too few live nodes; keeping unfiltered build")
         return 0
 
-    keep = [p for p in proxies if p["name"] in set(passed)][:TARGET]
+    # Tor-guard-style stability: nodes that keep passing across runs are
+    # preferred, so the published set leans on proven survivors.
     by_name = {n["name"]: n for n in meta.get("nodes", [])}
+    stability = dict(meta.get("stability") or {})
+    passed_set = set(passed)
+    for proxy in proxies:
+        node = by_name.get(proxy["name"], {})
+        ip = node.get("ip") or proxy.get("server", "")
+        entry = dict(stability.get(ip) or {})
+        if proxy["name"] in passed_set:
+            entry["passes"] = int(entry.get("passes") or 0) + 1
+        else:
+            entry["passes"] = 0
+        entry["last_gen"] = meta.get("generated_at", "")
+        stability[ip] = entry
+    if len(stability) > 600:
+        stability = dict(sorted(stability.items(),
+                                key=lambda kv: -int(kv[1].get("passes") or 0))[:600])
+
+    def stable_rank(proxy):
+        node = by_name.get(proxy["name"], {})
+        ip = node.get("ip") or proxy.get("server", "")
+        passes = int((stability.get(ip) or {}).get("passes") or 0)
+        return (-min(passes, 3), int(node.get("rank") or 999))
+
+    keep = sorted((p for p in proxies if p["name"] in passed_set), key=stable_rank)[:TARGET]
     rename = {}
     kept_meta = []
     for idx, proxy in enumerate(keep, start=1):
@@ -179,6 +206,7 @@ def main():
         "live_checked": True,
         "nodes": kept_meta,
         "purity_cache": meta.get("purity_cache") or {},
+        "stability": stability,
     }
     SELECTED_JSON.write_text(json.dumps(selected, ensure_ascii=False, indent=1), encoding="utf-8")
 

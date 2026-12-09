@@ -171,6 +171,17 @@ def load_purity_cache():
     return {}
 
 
+def load_stability():
+    try:
+        prev = json.loads(JSON_PATH.read_text(encoding="utf-8"))
+        stability = prev.get("stability") or {}
+        if isinstance(stability, dict):
+            return stability
+    except Exception:  # noqa: BLE001
+        pass
+    return {}
+
+
 def purity_check(ips, cache=None):
     fields = "query,proxy,hosting,isp,org,as,countryCode,city,regionName"
     url = f"{IP_API_BATCH}?fields={fields}"
@@ -380,17 +391,19 @@ def build_yaml(selected, stats, generated_at):
     for name in names:
         lines.append(f"  - {yaml_quote(name)}")
     lines.append("  url: http://cp.cloudflare.com/generate_204")
-    lines.append("  interval: 600")
+    lines.append("  interval: 180")
     lines.append("  timeout: 20000")
     lines.append("  tolerance: 50")
+    lines.append("  lazy: false")
     lines.append("- name: 故障转移")
     lines.append("  type: fallback")
     lines.append("  proxies:")
     for name in names:
         lines.append(f"  - {yaml_quote(name)}")
     lines.append("  url: http://cp.cloudflare.com/generate_204")
-    lines.append("  interval: 600")
+    lines.append("  interval: 180")
     lines.append("  timeout: 20000")
+    lines.append("  lazy: false")
     lines.append("rules:")
     lines.append("- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve")
     lines.append("- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve")
@@ -463,6 +476,7 @@ def main():
         fail(f"JP home pool too small: {len(jp_candidates)}")
 
     purity_cache = load_purity_cache()
+    stability = load_stability()
     purity = purity_check([row["ip"] for row in jp_candidates], purity_cache)
     for ip, info in purity.items():
         purity_cache[ip] = {
@@ -575,6 +589,7 @@ def main():
                 for n in selected
             ],
             "purity_cache": purity_cache,
+            "stability": stability,
         },
         ensure_ascii=False,
         indent=2,
@@ -613,6 +628,7 @@ def main():
                     for n in candidates
                 ],
                 "purity_cache": purity_cache,
+                "stability": stability,
             },
             ensure_ascii=False,
             indent=2,
