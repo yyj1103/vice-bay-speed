@@ -7,7 +7,7 @@ on:
       - 'scripts/build.py'
       - 'scripts/livecheck.py'
   schedule:
-    - cron: */15 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
