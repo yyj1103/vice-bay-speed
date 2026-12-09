@@ -1,211 +1,152 @@
 {
-  "generated_at": "2026-12-09 17:16 CST",
-  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
-  "fetch_count": 8,
-  "union_total": 187,
-  "jp_pool": 60,
-  "tier_a": 18,
-  "tier_b": 2,
-  "nodes": [
-    {
-      "rank": 1,
-      "tier": "A",
-      "ip": "115.179.206.241",
-      "isp": "ARTERIA Networks Corporation",
-      "city": "Minaminagasaki",
-      "ping": 13,
-      "speed": 692518025,
-      "name": "JP-01 🇯🇵 Minaminagasaki ARTERIA Networks"
-    },
-    {
-      "rank": 2,
-      "tier": "A",
-      "ip": "182.164.53.248",
-      "isp": "OPTAGE Inc.",
-      "city": "Kobe",
-      "ping": 2,
-      "speed": 948734457,
-      "name": "JP-02 🇯🇵 Kobe OPTAGE"
-    },
-    {
-      "rank": 3,
-      "tier": "A",
-      "ip": "221.245.60.21",
-      "isp": "UCOM Corp.",
-      "city": "Yokohama",
-      "ping": 2,
-      "speed": 91387630,
-      "name": "JP-03 🇯🇵 Yokohama UCOM"
-    },
-    {
-      "rank": 4,
-      "tier": "A",
-      "ip": "126.36.95.203",
-      "isp": "SoftBank Corp.",
-      "city": "Minato",
-      "ping": 4,
-      "speed": 130941809,
-      "name": "JP-04 🇯🇵 Minato SoftBank"
-    },
-    {
-      "rank": 5,
-      "tier": "A",
-      "ip": "115.37.60.64",
-      "isp": "Chubu Telecommunications Company, Inc.",
-      "city": "Nisshin",
-      "ping": 5,
-      "speed": 2027325111,
-      "name": "JP-05 🇯🇵 Nisshin Chubu Telecommunications"
-    },
-    {
-      "rank": 6,
-      "tier": "A",
-      "ip": "114.188.206.244",
-      "isp": "NTT Communications Corporation",
-      "city": "Osaka",
-      "ping": 5,
-      "speed": 284807183,
-      "name": "JP-06 🇯🇵 Osaka NTT Communications"
-    },
-    {
-      "rank": 7,
-      "tier": "A",
-      "ip": "153.200.67.135",
-      "isp": "NTT Communications Corporation",
-      "city": "Okayama",
-      "ping": 11,
-      "speed": 195916433,
-      "name": "JP-07 🇯🇵 Okayama NTT Communications"
-    },
-    {
-      "rank": 8,
-      "tier": "A",
-      "ip": "115.38.19.244",
-      "isp": "Chubu Telecommunications Company, Inc.",
-      "city": "Matsumoto",
-      "ping": 12,
-      "speed": 823612752,
-      "name": "JP-08 🇯🇵 Matsumoto Chubu Telecommunications"
-    },
-    {
-      "rank": 9,
-      "tier": "A",
-      "ip": "210.203.199.87",
-      "isp": "QTnet, Inc.",
-      "city": "Kasuga",
-      "ping": 20,
-      "speed": 91837786,
-      "name": "JP-09 🇯🇵 Kasuga QTnet"
-    },
-    {
-      "rank": 10,
-      "tier": "A",
-      "ip": "106.172.204.253",
-      "isp": "Kddi Corporation",
-      "city": "Kurokami",
-      "ping": 22,
-      "speed": 280673966,
-      "name": "JP-10 🇯🇵 Kurokami Kddi"
-    },
-    {
-      "rank": 11,
-      "tier": "A",
-      "ip": "59.135.173.211",
-      "isp": "DION (KDDI CORPORATION)",
-      "city": "Mizuhocho",
-      "ping": 22,
-      "speed": 54738077,
-      "name": "JP-11 🇯🇵 Mizuhocho DION KDDI"
-    },
-    {
-      "rank": 12,
-      "tier": "A",
-      "ip": "124.140.134.240",
-      "isp": "JCOM Co., Ltd.",
-      "city": "Asagayakita",
-      "ping": 94,
-      "speed": 128479327,
-      "name": "JP-12 🇯🇵 Asagayakita JCOM"
-    },
-    {
-      "rank": 13,
-      "tier": "A",
-      "ip": "218.220.155.188",
-      "isp": "HCT",
-      "city": "Kadoma",
-      "ping": 312,
-      "speed": 35759636,
-      "name": "JP-13 🇯🇵 Kadoma HCT"
-    },
-    {
-      "rank": 14,
-      "tier": "A",
-      "ip": "60.109.2.15",
-      "isp": "SoftBank Corp.",
-      "city": "Minato-ku",
-      "ping": 4,
-      "speed": 600960899,
-      "name": "JP-14 🇯🇵 Minato-ku SoftBank"
-    },
-    {
-      "rank": 15,
-      "tier": "A",
-      "ip": "92.202.136.79",
-      "isp": "Sony Network Communications Inc",
-      "city": "Mito",
-      "ping": 5,
-      "speed": 919180464,
-      "name": "JP-15 🇯🇵 Mito Sony Network"
-    },
-    {
-      "rank": 16,
-      "tier": "A",
-      "ip": "133.32.218.205",
-      "isp": "ARTERIA Networks Corporation",
-      "city": "Tokyo",
-      "ping": 5,
-      "speed": 47017180,
-      "name": "JP-16 🇯🇵 Tokyo ARTERIA Networks"
-    },
-    {
-      "rank": 17,
-      "tier": "A",
-      "ip": "153.173.50.137",
-      "isp": "NTT Communications Corporation",
-      "city": "Sapporo",
-      "ping": 19,
-      "speed": 148711510,
-      "name": "JP-17 🇯🇵 Sapporo NTT Communications"
-    },
-    {
-      "rank": 18,
-      "tier": "A",
-      "ip": "220.146.90.152",
-      "isp": "ASAHI Net, Inc.",
-      "city": "Tokyo",
-      "ping": 25,
-      "speed": 568177984,
-      "name": "JP-18 🇯🇵 Tokyo ASAHI Net"
-    },
-    {
-      "rank": 19,
-      "tier": "B",
-      "ip": "103.152.178.63",
-      "isp": "Ayao Takata",
-      "city": "Tottori Shi",
-      "ping": 20,
-      "speed": 28442396,
-      "name": "JP-19 🇯🇵 Tottori Shi Ayao Takata"
-    },
-    {
-      "rank": 20,
-      "tier": "B",
-      "ip": "39.110.155.139",
-      "isp": "Sony Network Communications Inc",
-      "city": "Tokyo",
-      "ping": 2,
-      "speed": 941492574,
-      "name": "JP-20 🇯🇵 Tokyo Sony Network"
-    }
-  ]
+ "generated_at": "2026-12-09 17:17 CST",
+ "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
+ "fetch_count": 8,
+ "union_total": 104,
+ "jp_pool": 25,
+ "tier_a": 4,
+ "tier_b": 10,
+ "live_checked": true,
+ "nodes": [
+  {
+   "rank": 1,
+   "tier": "A",
+   "ip": "115.179.206.241",
+   "isp": "ARTERIA Networks Corporation",
+   "city": "Minaminagasaki",
+   "ping": 13,
+   "speed": 692518025,
+   "name": "JP-01 🇯🇵 Minaminagasaki ARTERIA Networks"
+  },
+  {
+   "rank": 2,
+   "tier": "A",
+   "ip": "42.125.162.163",
+   "isp": "TOKAI Communications Corporation",
+   "city": "Fuji",
+   "ping": 5,
+   "speed": 294031080,
+   "name": "JP-02 🇯🇵 Fuji TOKAI Communications"
+  },
+  {
+   "rank": 3,
+   "tier": "A",
+   "ip": "218.46.209.158",
+   "isp": "Open Data Network",
+   "city": "Setagaya City",
+   "ping": 7,
+   "speed": 69695102,
+   "name": "JP-03 🇯🇵 Setagaya City Open Data"
+  },
+  {
+   "rank": 4,
+   "tier": "A",
+   "ip": "221.245.60.21",
+   "isp": "UCOM Corp.",
+   "city": "Yokohama",
+   "ping": 8,
+   "speed": 91387630,
+   "name": "JP-04 🇯🇵 Yokohama UCOM"
+  },
+  {
+   "rank": 5,
+   "tier": "B",
+   "ip": "207.65.181.159",
+   "isp": "Sony Network Communications Inc",
+   "city": "Ryōgoku",
+   "ping": 2,
+   "speed": 97704952,
+   "name": "JP-05 🇯🇵 Ry goku Sony Network"
+  },
+  {
+   "rank": 6,
+   "tier": "B",
+   "ip": "106.160.57.71",
+   "isp": "Kddi Corporation",
+   "city": "Daimon",
+   "ping": 3,
+   "speed": 731161239,
+   "name": "JP-06 🇯🇵 Daimon Kddi"
+  },
+  {
+   "rank": 7,
+   "tier": "B",
+   "ip": "152.165.26.72",
+   "isp": "Sony Network Communications Inc",
+   "city": "Shimomeguro",
+   "ping": 4,
+   "speed": 205149725,
+   "name": "JP-07 🇯🇵 Shimomeguro Sony Network"
+  },
+  {
+   "rank": 8,
+   "tier": "B",
+   "ip": "60.97.32.246",
+   "isp": "SoftBank Corp.",
+   "city": "Minato-ku",
+   "ping": 5,
+   "speed": 501359252,
+   "name": "JP-08 🇯🇵 Minato-ku SoftBank"
+  },
+  {
+   "rank": 9,
+   "tier": "B",
+   "ip": "126.77.72.127",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 6,
+   "speed": 88374961,
+   "name": "JP-09 🇯🇵 Minato SoftBank"
+  },
+  {
+   "rank": 10,
+   "tier": "B",
+   "ip": "221.132.110.237",
+   "isp": "ICC Corporation",
+   "city": "Ichinomiya",
+   "ping": 7,
+   "speed": 96631968,
+   "name": "JP-10 🇯🇵 Ichinomiya ICC"
+  },
+  {
+   "rank": 11,
+   "tier": "B",
+   "ip": "113.153.88.108",
+   "isp": "DION (KDDI CORPORATION)",
+   "city": "Toyonaka",
+   "ping": 8,
+   "speed": 53818628,
+   "name": "JP-11 🇯🇵 Toyonaka DION KDDI"
+  },
+  {
+   "rank": 12,
+   "tier": "B",
+   "ip": "211.135.74.217",
+   "isp": "JCOM Co., Ltd.",
+   "city": "Matsuzakicho",
+   "ping": 12,
+   "speed": 224534846,
+   "name": "JP-12 🇯🇵 Matsuzakicho JCOM"
+  },
+  {
+   "rank": 13,
+   "tier": "B",
+   "ip": "60.108.64.157",
+   "isp": "SoftBank Corp.",
+   "city": "Minato-ku",
+   "ping": 13,
+   "speed": 282940868,
+   "name": "JP-13 🇯🇵 Minato-ku SoftBank"
+  },
+  {
+   "rank": 14,
+   "tier": "B",
+   "ip": "126.107.144.157",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 15,
+   "speed": 215438147,
+   "name": "JP-14 🇯🇵 Minato SoftBank"
+  }
+ ]
 }
