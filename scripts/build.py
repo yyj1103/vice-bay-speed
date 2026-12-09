@@ -18,6 +18,7 @@ previous published subscription.
 
 import base64
 import json
+import os
 import re
 import sys
 import time
@@ -33,6 +34,7 @@ FETCH_GAP_SECONDS = 2
 FETCH_RETRIES = 3
 MIN_SUCCESSFUL_FETCHES = 5
 TARGET_NODES = 20
+CANDIDATE_NODES = 40
 MIN_QUALIFYING = 10
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -488,8 +490,9 @@ def main():
     selected = parsed[:TARGET_NODES]
     if len(selected) < MIN_QUALIFYING:
         fail(f"only {len(selected)} usable nodes, need at least {MIN_QUALIFYING}")
+    candidates = parsed[:CANDIDATE_NODES]
 
-    for idx, node in enumerate(selected, start=1):
+    for idx, node in enumerate(candidates, start=1):
         node["rank"] = idx
         place = sanitize_place(node["city"]) or "Japan"
         node["name"] = f"JP-{idx:02d} 🇯🇵 {place} {short_isp(node['isp'])}"
@@ -533,12 +536,68 @@ def main():
     write_atomic(INDEX_PATH, index_text)
     write_atomic(JSON_PATH, json_text)
 
+    cand_stats = dict(stats)
+    cand_stats["tier_a"] = sum(1 for n in candidates if n["tier"] == "A")
+    cand_stats["tier_b"] = sum(1 for n in candidates if n["tier"] == "B")
+    write_atomic(REPO_ROOT / "candidates.yaml", build_yaml(candidates, cand_stats, generated_at))
+    write_atomic(
+        REPO_ROOT / "candidates-meta.json",
+        json.dumps(
+            {
+                "generated_at": f"{generated_at} CST",
+                "fetch_count": fetch_count,
+                "union_total": len(union),
+                "jp_pool": len(jp_candidates),
+                "tier_a": stats["tier_a"],
+                "tier_b": stats["tier_b"],
+                "nodes": [
+                    {
+                        "rank": n["rank"],
+                        "tier": n["tier"],
+                        "ip": n["ip"],
+                        "isp": n["isp"],
+                        "city": n["city"],
+                        "ping": n["ping"],
+                        "speed": n["speed"],
+                        "name": n["name"],
+                    }
+                    for n in candidates
+                ],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ) + "\n",
+    )
+
     log(
         f"done: {len(selected)} nodes (A={stats['tier_a']}, B={stats['tier_b']}), "
         f"fetches={fetch_count}, union={stats['union_total']}, JP pool={stats['jp_pool']}"
     )
     for n in selected[:3]:
         log(f"  top {n['rank']}: [{n['tier']}] {n['ip']} {n['isp']} {n['city']} ping={n['ping']} speed={n['speed']}")
+
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        try:
+            import gzip
+            import subprocess
+
+            mihomo_path = Path("/tmp/mihomo")
+            if not mihomo_path.exists():
+                log("downloading Mihomo for live check...")
+                data = http_get(
+                    "https://github.com/MetaCubeX/mihomo/releases/download/"
+                    "v1.19.34/mihomo-linux-amd64-v1.19.34.gz",
+                    timeout=120,
+                )
+                mihomo_path.write_bytes(gzip.decompress(data))
+                mihomo_path.chmod(0o755)
+            log("running live check...")
+            subprocess.run(
+                [sys.executable, str(REPO_ROOT / "scripts" / "livecheck.py")],
+                check=False,
+            )
+        except Exception as exc:
+            log(f"live check skipped: {exc}")
 
 
 if __name__ == "__main__":
