@@ -453,23 +453,39 @@ def main():
                 "config_b64": row["config_b64"],
             }
         )
-    qualified.sort(key=lambda n: (0 if n["tier"] == "A" else 1, n["ping"], -n["speed"]))
-    log(
-        f"qualified: A={sum(1 for n in qualified if n['tier'] == 'A')}, "
-        f"B={sum(1 for n in qualified if n['tier'] == 'B')}"
-    )
-
-    selected = []
+    parsed = []
     for node in qualified:
-        if len(selected) >= TARGET_NODES:
-            break
         ovpn = parse_ovpn(node["config_b64"], node["ip"])
         if ovpn is None:
             log(f"skip {node['ip']}: unusable OpenVPN config")
             continue
         node = dict(node)
         node["ovpn"] = ovpn
-        selected.append(node)
+        parsed.append(node)
+
+    def transport_rank(node):
+        ovpn = node["ovpn"]
+        if ovpn["proto"] == "tcp" and ovpn["port"] == 443:
+            return 0
+        if ovpn["proto"] == "tcp":
+            return 1
+        return 2
+
+    parsed.sort(
+        key=lambda n: (
+            0 if n["tier"] == "A" else 1,
+            transport_rank(n),
+            n["ping"],
+            -n["speed"],
+        )
+    )
+    log(
+        f"qualified: A={sum(1 for n in parsed if n['tier'] == 'A')}, "
+        f"B={sum(1 for n in parsed if n['tier'] == 'B')}, "
+        f"tcp443={sum(1 for n in parsed if transport_rank(n) == 0)}"
+    )
+
+    selected = parsed[:TARGET_NODES]
     if len(selected) < MIN_QUALIFYING:
         fail(f"only {len(selected)} usable nodes, need at least {MIN_QUALIFYING}")
 
