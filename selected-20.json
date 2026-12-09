@@ -1,211 +1,211 @@
 {
-  "generated_at": "2026-12-09 16:17 CST",
+  "generated_at": "2026-12-09 16:39 CST",
   "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
   "fetch_count": 8,
-  "union_total": 103,
-  "jp_pool": 39,
-  "tier_a": 14,
-  "tier_b": 6,
+  "union_total": 100,
+  "jp_pool": 40,
+  "tier_a": 15,
+  "tier_b": 5,
   "nodes": [
     {
       "rank": 1,
       "tier": "A",
-      "ip": "126.66.206.228",
-      "isp": "SoftBank Corp.",
-      "city": "Minato",
+      "ip": "133.130.225.248",
+      "isp": "NTT PC Communications, Inc.",
+      "city": "Chiyoda City",
       "ping": 4,
-      "speed": 53352323,
-      "name": "JP-01 🇯🇵 Minato SoftBank"
+      "speed": 528543345,
+      "name": "JP-01 🇯🇵 Chiyoda City NTT PC"
     },
     {
       "rank": 2,
       "tier": "A",
-      "ip": "61.193.112.134",
-      "isp": "BIGLOBE Inc.",
-      "city": "Shinjuku",
-      "ping": 6,
-      "speed": 47814508,
-      "name": "JP-02 🇯🇵 Shinjuku BIGLOBE"
+      "ip": "217.178.25.183",
+      "isp": "Internet Multifeed CO.",
+      "city": "Tokyo",
+      "ping": 5,
+      "speed": 928409416,
+      "name": "JP-02 🇯🇵 Tokyo Internet Multifeed"
     },
     {
       "rank": 3,
       "tier": "A",
-      "ip": "180.198.201.15",
-      "isp": "Chubu Telecommunications Company, Inc.",
-      "city": "Nagoya",
-      "ping": 8,
-      "speed": 935735745,
-      "name": "JP-03 🇯🇵 Nagoya Chubu Telecommunications"
+      "ip": "175.131.94.111",
+      "isp": "Kddi Corporation",
+      "city": "Kyoto",
+      "ping": 6,
+      "speed": 63708658,
+      "name": "JP-03 🇯🇵 Kyoto Kddi"
     },
     {
       "rank": 4,
       "tier": "A",
-      "ip": "153.189.199.176",
-      "isp": "NTT Communications Corporation",
-      "city": "Utsunomiya",
-      "ping": 9,
-      "speed": 33233146,
-      "name": "JP-04 🇯🇵 Utsunomiya NTT Communications"
+      "ip": "130.62.166.217",
+      "isp": "Internet Multifeed CO.",
+      "city": "Osaka",
+      "ping": 7,
+      "speed": 623039640,
+      "name": "JP-04 🇯🇵 Osaka Internet Multifeed"
     },
     {
       "rank": 5,
       "tier": "A",
-      "ip": "14.132.78.48",
-      "isp": "Chubu Telecommunications Company, Inc.",
-      "city": "Shizuoka",
-      "ping": 10,
-      "speed": 967248264,
-      "name": "JP-05 🇯🇵 Shizuoka Chubu Telecommunications"
+      "ip": "122.145.80.164",
+      "isp": "STNet, Incorporated",
+      "city": "Kochi",
+      "ping": 9,
+      "speed": 431859132,
+      "name": "JP-05 🇯🇵 Kochi STNet Incorporated"
     },
     {
       "rank": 6,
       "tier": "A",
-      "ip": "104.251.154.242",
-      "isp": "Cable Television Saiki",
-      "city": "Saiki",
-      "ping": 11,
-      "speed": 843078510,
-      "name": "JP-06 🇯🇵 Saiki Cable Television"
+      "ip": "220.211.197.13",
+      "isp": "Sony Network Communications Inc.",
+      "city": "Chiyoda City",
+      "ping": 9,
+      "speed": 234633756,
+      "name": "JP-06 🇯🇵 Chiyoda City Sony Network"
     },
     {
       "rank": 7,
       "tier": "A",
-      "ip": "27.134.172.97",
-      "isp": "STNet, Incorporated",
-      "city": "Kochi",
-      "ping": 13,
-      "speed": 451744004,
-      "name": "JP-07 🇯🇵 Kochi STNet Incorporated"
+      "ip": "121.114.161.196",
+      "isp": "NTT Communications Corporation",
+      "city": "Tokyo",
+      "ping": 9,
+      "speed": 78941629,
+      "name": "JP-07 🇯🇵 Tokyo NTT Communications"
     },
     {
       "rank": 8,
+      "tier": "A",
+      "ip": "123.1.29.235",
+      "isp": "Chubu Telecommunications Company, Inc.",
+      "city": "Hamamatsu",
+      "ping": 10,
+      "speed": 90396892,
+      "name": "JP-08 🇯🇵 Hamamatsu Chubu Telecommunications"
+    },
+    {
+      "rank": 9,
+      "tier": "A",
+      "ip": "210.156.187.145",
+      "isp": "Mirai Communication Network Inc.",
+      "city": "Ena",
+      "ping": 11,
+      "speed": 174622095,
+      "name": "JP-09 🇯🇵 Ena Mirai Communication"
+    },
+    {
+      "rank": 10,
       "tier": "A",
       "ip": "115.179.206.241",
       "isp": "ARTERIA Networks Corporation",
       "city": "Minaminagasaki",
       "ping": 13,
       "speed": 229118043,
-      "name": "JP-08 🇯🇵 Minaminagasaki ARTERIA Networks"
-    },
-    {
-      "rank": 9,
-      "tier": "A",
-      "ip": "153.208.131.192",
-      "isp": "NTT Communications Corporation",
-      "city": "Sendai",
-      "ping": 14,
-      "speed": 14608619,
-      "name": "JP-09 🇯🇵 Sendai NTT Communications"
-    },
-    {
-      "rank": 10,
-      "tier": "A",
-      "ip": "180.51.107.2",
-      "isp": "NTT Communications Corporation",
-      "city": "Higashine",
-      "ping": 16,
-      "speed": 38999841,
-      "name": "JP-10 🇯🇵 Higashine NTT Communications"
+      "name": "JP-10 🇯🇵 Minaminagasaki ARTERIA Networks"
     },
     {
       "rank": 11,
       "tier": "A",
-      "ip": "106.172.204.253",
-      "isp": "Kddi Corporation",
-      "city": "Kurokami",
-      "ping": 22,
-      "speed": 441659129,
-      "name": "JP-11 🇯🇵 Kurokami Kddi"
+      "ip": "149.54.194.77",
+      "isp": "ITEC HANKYU HANSHIN CO., LTD.",
+      "city": "Itami",
+      "ping": 19,
+      "speed": 122784356,
+      "name": "JP-11 🇯🇵 Itami ITEC HANKYU"
     },
     {
       "rank": 12,
       "tier": "A",
-      "ip": "220.146.90.152",
-      "isp": "ASAHI Net, Inc.",
-      "city": "Tokyo",
-      "ping": 25,
-      "speed": 568177984,
-      "name": "JP-12 🇯🇵 Tokyo ASAHI Net"
+      "ip": "210.203.199.87",
+      "isp": "QTnet, Inc.",
+      "city": "Kasuga",
+      "ping": 20,
+      "speed": 90531280,
+      "name": "JP-12 🇯🇵 Kasuga QTnet"
     },
     {
       "rank": 13,
       "tier": "A",
-      "ip": "220.210.182.199",
-      "isp": "Internet Initiative Japan Inc.",
-      "city": "Tokyo",
-      "ping": 32,
-      "speed": 25532119,
-      "name": "JP-13 🇯🇵 Tokyo Internet Initiative"
+      "ip": "125.14.137.233",
+      "isp": "JCOM Co",
+      "city": "Nakano City",
+      "ping": 21,
+      "speed": 673420043,
+      "name": "JP-13 🇯🇵 Nakano City JCOM Co"
     },
     {
       "rank": 14,
       "tier": "A",
-      "ip": "218.220.155.188",
-      "isp": "HCT",
-      "city": "Kadoma",
-      "ping": 312,
-      "speed": 35759636,
-      "name": "JP-14 🇯🇵 Kadoma HCT"
+      "ip": "59.135.173.211",
+      "isp": "DION (KDDI CORPORATION)",
+      "city": "Mizuhocho",
+      "ping": 22,
+      "speed": 54738077,
+      "name": "JP-14 🇯🇵 Mizuhocho DION KDDI"
     },
     {
       "rank": 15,
-      "tier": "B",
-      "ip": "133.149.217.130",
-      "isp": "ARTERIA Networks Corporation",
-      "city": "Tokyo",
-      "ping": 2,
-      "speed": 810560112,
-      "name": "JP-15 🇯🇵 Tokyo ARTERIA Networks"
+      "tier": "A",
+      "ip": "110.132.228.211",
+      "isp": "JCOM Co., Ltd.",
+      "city": "Fujisawa",
+      "ping": 25,
+      "speed": 81108233,
+      "name": "JP-15 🇯🇵 Fujisawa JCOM"
     },
     {
       "rank": 16,
       "tier": "B",
-      "ip": "112.70.195.227",
-      "isp": "OPTAGE Inc.",
-      "city": "Osaka",
-      "ping": 2,
-      "speed": 722502046,
-      "name": "JP-16 🇯🇵 Osaka OPTAGE"
+      "ip": "147.192.109.104",
+      "isp": "Sony Network Communications Inc",
+      "city": "Katsushika",
+      "ping": 1,
+      "speed": 400228989,
+      "name": "JP-16 🇯🇵 Katsushika Sony Network"
     },
     {
       "rank": 17,
       "tier": "B",
-      "ip": "58.87.159.9",
-      "isp": "Sony Network Communications Inc",
-      "city": "Narashino Shi",
+      "ip": "106.161.34.210",
+      "isp": "Kddi Corporation",
+      "city": "Nerima City",
       "ping": 2,
-      "speed": 403894187,
-      "name": "JP-17 🇯🇵 Narashino Shi Sony Network"
+      "speed": 854264372,
+      "name": "JP-17 🇯🇵 Nerima City Kddi"
     },
     {
       "rank": 18,
       "tier": "B",
-      "ip": "133.32.226.132",
-      "isp": "ARTERIA Networks Corporation",
-      "city": "Sumiyoshi",
+      "ip": "223.132.252.176",
+      "isp": "So-net Entertainment Corporation",
+      "city": "Nakano City",
       "ping": 2,
-      "speed": 88499832,
-      "name": "JP-18 🇯🇵 Sumiyoshi ARTERIA Networks"
+      "speed": 195963355,
+      "name": "JP-18 🇯🇵 Nakano City So-net Entertainment"
     },
     {
       "rank": 19,
       "tier": "B",
-      "ip": "124.110.175.78",
-      "isp": "ZTV Co., ltd",
-      "city": "Tsu",
+      "ip": "118.154.24.167",
+      "isp": "DION (KDDI CORPORATION)",
+      "city": "Tokyo",
       "ping": 3,
-      "speed": 204993345,
-      "name": "JP-19 🇯🇵 Tsu ZTV Co"
+      "speed": 833172536,
+      "name": "JP-19 🇯🇵 Tokyo DION KDDI"
     },
     {
       "rank": 20,
       "tier": "B",
-      "ip": "153.216.254.240",
-      "isp": "NTT Communications Corporation",
-      "city": "Tokyo",
-      "ping": 4,
-      "speed": 48369254,
-      "name": "JP-20 🇯🇵 Tokyo NTT Communications"
+      "ip": "60.108.251.162",
+      "isp": "SoftBank Corp.",
+      "city": "Minato-ku",
+      "ping": 3,
+      "speed": 637879577,
+      "name": "JP-20 🇯🇵 Minato-ku SoftBank"
     }
   ]
 }
