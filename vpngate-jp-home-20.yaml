@@ -1,5 +1,5 @@
 # VPNGate 日本家宽 Clash (Mihomo OpenVPN) 订阅
-# 生成时间: 2026-12-10 20:10 CST (VPNGate 接口 8 次取并集, 并集池 104 个, JP家宽池 44 个, A级 16 个 + B级 4 个)
+# 生成时间: 2026-12-10 20:40 CST (VPNGate 接口 8 次取并集, 并集池 99 个, JP家宽池 33 个, A级 7 个 + B级 13 个)
 # 实测: CI 中 Mihomo 延迟测试通过 20 个节点 (20 秒超时), 其余候选已剔除
 # 纯净度: ip-api proxy/hosting 检查, A级 proxy=false+hosting=false, B级 住宅ISP+hosting=false (proxy=true), 已排除 SoftEther 学术节点 219.100.37.x
 # 注意: VPNGate 志愿者节点会变化, 本订阅每小时自动更新, 失效节点请在自动测速组切换, 需要 Mihomo 内核支持 openvpn 类型 (v1.19+)
@@ -30,10 +30,10 @@ dns:
   fallback-filter:
     geoip: false
 proxies:
-- name: JP-01 🇯🇵 Shinjuku JCOM
+- name: JP-01 🇯🇵 Osaka OPTAGE
   type: openvpn
-  server: 27.139.103.136
-  port: 1940
+  server: 112.70.195.227
+  port: 1520
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -80,10 +80,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-02 🇯🇵 Yokohama NTT Communications
+- name: JP-02 🇯🇵 Tochigi Cable TV
   type: openvpn
-  server: 180.15.157.150
-  port: 1652
+  server: 118.82.55.107
+  port: 1290
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -130,10 +130,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-03 🇯🇵 Hitachi Sony Network
+- name: JP-03 🇯🇵 Nakano City So-net Entertainment
   type: openvpn
-  server: 39.111.204.72
-  port: 1622
+  server: 223.132.252.176
+  port: 1551
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -180,10 +180,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-04 🇯🇵 Kochi CATV Network
+- name: JP-04 🇯🇵 Nishiterao ARTERIA Networks
   type: openvpn
-  server: 211.7.244.234
-  port: 1793
+  server: 58.159.27.189
+  port: 1634
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -230,10 +230,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-05 🇯🇵 Minato-ku SoftBank
+- name: JP-05 🇯🇵 Akita Cable Networks
   type: openvpn
-  server: 60.68.172.110
-  port: 1296
+  server: 61.11.157.161
+  port: 1542
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -280,10 +280,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-06 🇯🇵 Minato-ku SoftBank
+- name: JP-06 🇯🇵 Tokyo NTT Communications
   type: openvpn
-  server: 60.111.252.5
-  port: 1391
+  server: 153.189.177.188
+  port: 1623
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -330,10 +330,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-07 🇯🇵 Osaka NTT Communications
+- name: JP-07 🇯🇵 Minato SoftBank
   type: openvpn
-  server: 153.169.167.16
-  port: 1977
+  server: 126.11.102.122
+  port: 1518
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -380,10 +380,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-08 🇯🇵 Matsuyama NTT Communications
+- name: JP-08 🇯🇵 Minato SoftBank
   type: openvpn
-  server: 123.219.119.164
-  port: 1911
+  server: 126.84.231.206
+  port: 1248
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -430,10 +430,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-09 🇯🇵 Shizuoka Chubu Telecommunications
+- name: JP-09 🇯🇵 Kadoma HCT
   type: openvpn
-  server: 14.132.78.48
-  port: 1822
+  server: 218.220.155.188
+  port: 1327
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -480,10 +480,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-10 🇯🇵 Bukk ch NTT Communications
+- name: JP-10 🇯🇵 Tokorozawa DION KDDI
   type: openvpn
-  server: 180.53.68.173
-  port: 1778
+  server: 118.159.28.138
+  port: 1326
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -530,10 +530,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-11 🇯🇵 Minato SoftBank
+- name: JP-11 🇯🇵 Ogura Kddi
   type: openvpn
-  server: 126.218.26.174
-  port: 1284
+  server: 175.129.177.154
+  port: 1460
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -580,10 +580,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-12 🇯🇵 Chiyoda City Sony Network
+- name: JP-12 🇯🇵 Sano SCTV
   type: openvpn
-  server: 120.75.221.37
-  port: 1988
+  server: 59.128.74.144
+  port: 1637
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -630,10 +630,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-13 🇯🇵 Minaminakano Sony Network
+- name: JP-13 🇯🇵 Kasugai Chubu Telecommunications
   type: openvpn
-  server: 133.114.90.172
-  port: 1632
+  server: 123.48.51.123
+  port: 1645
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -680,10 +680,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-14 🇯🇵 Minato-ku SoftBank
+- name: JP-14 🇯🇵 Yokohama NTT Communications
   type: openvpn
-  server: 60.153.248.204
-  port: 1400
+  server: 153.151.191.71
+  port: 1510
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -730,10 +730,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-15 🇯🇵 Toyama NTT Communications
+- name: JP-15 🇯🇵 Minato-ku SoftBank
   type: openvpn
-  server: 153.203.26.185
-  port: 1674
+  server: 60.100.220.178
+  port: 1437
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -780,10 +780,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-16 🇯🇵 Utsunomiya DION KDDI
+- name: JP-16 🇯🇵 Fukuoka NTT Communications
   type: openvpn
-  server: 121.106.135.81
-  port: 1659
+  server: 180.16.35.7
+  port: 1896
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -830,10 +830,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-17 🇯🇵 Aizu-wakamatsu Shi Kddi
+- name: JP-17 🇯🇵 Daimy JCOM
   type: openvpn
-  server: 14.101.10.239
-  port: 1352
+  server: 119.175.43.134
+  port: 1258
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -880,10 +880,10 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-18 🇯🇵 K riyama Kddi
+- name: JP-18 🇯🇵 Sapporo NTT Communications
   type: openvpn
-  server: 111.106.171.215
-  port: 1941
+  server: 222.147.5.142
+  port: 1711
   proto: tcp
   cipher: AES-128-CBC
   data-ciphers:
@@ -932,14 +932,14 @@ proxies:
     \n-----END RSA PRIVATE KEY-----\n"
 - name: JP-19 🇯🇵 Minato SoftBank
   type: openvpn
-  server: 218.112.124.143
-  port: 1267
-  proto: tcp
+  server: 126.75.85.180
+  port: 1982
+  proto: udp
   cipher: AES-128-CBC
   data-ciphers:
   - AES-128-CBC
   auth: SHA1
-  udp: false
+  udp: true
   handshake-timeout: 30
   ca: "-----BEGIN CERTIFICATE-----\r\nMIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw\r\
     \nTzELMAkGA1UEBhMCVVMxKTAnBgNVBAoTIEludGVybmV0IFNlY3VyaXR5IFJlc2Vh\r\ncmNoIEdyb3VwMRUwEwYDVQQDEwxJU1JHIFJvb3QgWDEwHhcNMTUwNjA0MTEwNDM4\r\
@@ -980,16 +980,16 @@ proxies:
     \nKxaZQz7yqHupWlLGF68DPHxkZVVSagDnV/sztWX6SFsCqFVnxIXifXGC4cW5Nm9g\r\nva8q4QKBgQCEhLVeUfdwKvkZ94g/GFz731Z2hrdVhgMZaU/u6t0V95+YezPNCQZB\r\
     \nwmE9Mmlbq1emDeROivjCfoGhR3kZXW1pTKlLh6ZMUQUOpptdXva8XxfoqQwa3enA\r\nM7muBbF0XN7VO80iJPv+PmIZdEIAkpwKfi201YB+BafCIuGxIF50Vg==\r\
     \n-----END RSA PRIVATE KEY-----\n"
-- name: JP-20 🇯🇵 Shizuoka DION KDDI
+- name: JP-20 🇯🇵 Sapporo JPNIC
   type: openvpn
-  server: 114.19.192.131
-  port: 1818
-  proto: tcp
+  server: 218.41.150.225
+  port: 1195
+  proto: udp
   cipher: AES-128-CBC
   data-ciphers:
   - AES-128-CBC
   auth: SHA1
-  udp: false
+  udp: true
   handshake-timeout: 30
   ca: "-----BEGIN CERTIFICATE-----\r\nMIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw\r\
     \nTzELMAkGA1UEBhMCVVMxKTAnBgNVBAoTIEludGVybmV0IFNlY3VyaXR5IFJlc2Vh\r\ncmNoIEdyb3VwMRUwEwYDVQQDEwxJU1JHIFJvb3QgWDEwHhcNMTUwNjA0MTEwNDM4\r\
@@ -1034,51 +1034,51 @@ proxy-groups:
 - name: 🇯🇵 日本家宽
   type: select
   proxies:
-  - JP-05 🇯🇵 Minato-ku SoftBank
-  - JP-06 🇯🇵 Minato-ku SoftBank
-  - JP-07 🇯🇵 Osaka NTT Communications
-  - JP-08 🇯🇵 Matsuyama NTT Communications
-  - JP-09 🇯🇵 Shizuoka Chubu Telecommunications
-  - JP-10 🇯🇵 Bukk ch NTT Communications
-  - JP-11 🇯🇵 Minato SoftBank
-  - JP-12 🇯🇵 Chiyoda City Sony Network
-  - JP-13 🇯🇵 Minaminakano Sony Network
-  - JP-02 🇯🇵 Yokohama NTT Communications
-  - JP-03 🇯🇵 Hitachi Sony Network
-  - JP-14 🇯🇵 Minato-ku SoftBank
-  - JP-04 🇯🇵 Kochi CATV Network
-  - JP-15 🇯🇵 Toyama NTT Communications
-  - JP-16 🇯🇵 Utsunomiya DION KDDI
-  - JP-17 🇯🇵 Aizu-wakamatsu Shi Kddi
-  - JP-18 🇯🇵 K riyama Kddi
+  - JP-06 🇯🇵 Tokyo NTT Communications
+  - JP-07 🇯🇵 Minato SoftBank
+  - JP-08 🇯🇵 Minato SoftBank
+  - JP-09 🇯🇵 Kadoma HCT
+  - JP-10 🇯🇵 Tokorozawa DION KDDI
+  - JP-03 🇯🇵 Nakano City So-net Entertainment
+  - JP-11 🇯🇵 Ogura Kddi
+  - JP-12 🇯🇵 Sano SCTV
+  - JP-01 🇯🇵 Osaka OPTAGE
+  - JP-13 🇯🇵 Kasugai Chubu Telecommunications
+  - JP-14 🇯🇵 Yokohama NTT Communications
+  - JP-15 🇯🇵 Minato-ku SoftBank
+  - JP-16 🇯🇵 Fukuoka NTT Communications
+  - JP-02 🇯🇵 Tochigi Cable TV
+  - JP-17 🇯🇵 Daimy JCOM
+  - JP-04 🇯🇵 Nishiterao ARTERIA Networks
+  - JP-05 🇯🇵 Akita Cable Networks
+  - JP-18 🇯🇵 Sapporo NTT Communications
   - JP-19 🇯🇵 Minato SoftBank
-  - JP-20 🇯🇵 Shizuoka DION KDDI
-  - JP-01 🇯🇵 Shinjuku JCOM
+  - JP-20 🇯🇵 Sapporo JPNIC
   - 自动测速
   - DIRECT
 - name: 自动测速
   type: url-test
   proxies:
-  - JP-05 🇯🇵 Minato-ku SoftBank
-  - JP-06 🇯🇵 Minato-ku SoftBank
-  - JP-07 🇯🇵 Osaka NTT Communications
-  - JP-08 🇯🇵 Matsuyama NTT Communications
-  - JP-09 🇯🇵 Shizuoka Chubu Telecommunications
-  - JP-10 🇯🇵 Bukk ch NTT Communications
-  - JP-11 🇯🇵 Minato SoftBank
-  - JP-12 🇯🇵 Chiyoda City Sony Network
-  - JP-13 🇯🇵 Minaminakano Sony Network
-  - JP-02 🇯🇵 Yokohama NTT Communications
-  - JP-03 🇯🇵 Hitachi Sony Network
-  - JP-14 🇯🇵 Minato-ku SoftBank
-  - JP-04 🇯🇵 Kochi CATV Network
-  - JP-15 🇯🇵 Toyama NTT Communications
-  - JP-16 🇯🇵 Utsunomiya DION KDDI
-  - JP-17 🇯🇵 Aizu-wakamatsu Shi Kddi
-  - JP-18 🇯🇵 K riyama Kddi
+  - JP-06 🇯🇵 Tokyo NTT Communications
+  - JP-07 🇯🇵 Minato SoftBank
+  - JP-08 🇯🇵 Minato SoftBank
+  - JP-09 🇯🇵 Kadoma HCT
+  - JP-10 🇯🇵 Tokorozawa DION KDDI
+  - JP-03 🇯🇵 Nakano City So-net Entertainment
+  - JP-11 🇯🇵 Ogura Kddi
+  - JP-12 🇯🇵 Sano SCTV
+  - JP-01 🇯🇵 Osaka OPTAGE
+  - JP-13 🇯🇵 Kasugai Chubu Telecommunications
+  - JP-14 🇯🇵 Yokohama NTT Communications
+  - JP-15 🇯🇵 Minato-ku SoftBank
+  - JP-16 🇯🇵 Fukuoka NTT Communications
+  - JP-02 🇯🇵 Tochigi Cable TV
+  - JP-17 🇯🇵 Daimy JCOM
+  - JP-04 🇯🇵 Nishiterao ARTERIA Networks
+  - JP-05 🇯🇵 Akita Cable Networks
+  - JP-18 🇯🇵 Sapporo NTT Communications
   - JP-19 🇯🇵 Minato SoftBank
-  - JP-20 🇯🇵 Shizuoka DION KDDI
-  - JP-01 🇯🇵 Shinjuku JCOM
+  - JP-20 🇯🇵 Sapporo JPNIC
   url: http://cp.cloudflare.com/generate_204
   interval: 180
   timeout: 20000
@@ -1087,26 +1087,26 @@ proxy-groups:
 - name: 故障转移
   type: fallback
   proxies:
-  - JP-05 🇯🇵 Minato-ku SoftBank
-  - JP-06 🇯🇵 Minato-ku SoftBank
-  - JP-07 🇯🇵 Osaka NTT Communications
-  - JP-08 🇯🇵 Matsuyama NTT Communications
-  - JP-09 🇯🇵 Shizuoka Chubu Telecommunications
-  - JP-10 🇯🇵 Bukk ch NTT Communications
-  - JP-11 🇯🇵 Minato SoftBank
-  - JP-12 🇯🇵 Chiyoda City Sony Network
-  - JP-13 🇯🇵 Minaminakano Sony Network
-  - JP-02 🇯🇵 Yokohama NTT Communications
-  - JP-03 🇯🇵 Hitachi Sony Network
-  - JP-14 🇯🇵 Minato-ku SoftBank
-  - JP-04 🇯🇵 Kochi CATV Network
-  - JP-15 🇯🇵 Toyama NTT Communications
-  - JP-16 🇯🇵 Utsunomiya DION KDDI
-  - JP-17 🇯🇵 Aizu-wakamatsu Shi Kddi
-  - JP-18 🇯🇵 K riyama Kddi
+  - JP-06 🇯🇵 Tokyo NTT Communications
+  - JP-07 🇯🇵 Minato SoftBank
+  - JP-08 🇯🇵 Minato SoftBank
+  - JP-09 🇯🇵 Kadoma HCT
+  - JP-10 🇯🇵 Tokorozawa DION KDDI
+  - JP-03 🇯🇵 Nakano City So-net Entertainment
+  - JP-11 🇯🇵 Ogura Kddi
+  - JP-12 🇯🇵 Sano SCTV
+  - JP-01 🇯🇵 Osaka OPTAGE
+  - JP-13 🇯🇵 Kasugai Chubu Telecommunications
+  - JP-14 🇯🇵 Yokohama NTT Communications
+  - JP-15 🇯🇵 Minato-ku SoftBank
+  - JP-16 🇯🇵 Fukuoka NTT Communications
+  - JP-02 🇯🇵 Tochigi Cable TV
+  - JP-17 🇯🇵 Daimy JCOM
+  - JP-04 🇯🇵 Nishiterao ARTERIA Networks
+  - JP-05 🇯🇵 Akita Cable Networks
+  - JP-18 🇯🇵 Sapporo NTT Communications
   - JP-19 🇯🇵 Minato SoftBank
-  - JP-20 🇯🇵 Shizuoka DION KDDI
-  - JP-01 🇯🇵 Shinjuku JCOM
+  - JP-20 🇯🇵 Sapporo JPNIC
   url: http://cp.cloudflare.com/generate_204
   interval: 180
   timeout: 20000
