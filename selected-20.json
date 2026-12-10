@@ -1,132 +1,112 @@
 {
- "generated_at": "2026-12-11 03:24 CST",
+ "generated_at": "2026-12-11 03:54 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 103,
- "jp_pool": 26,
- "tier_a": 6,
- "tier_b": 6,
+ "union_total": 121,
+ "jp_pool": 47,
+ "tier_a": 2,
+ "tier_b": 8,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
    "tier": "A",
-   "ip": "153.189.199.176",
-   "isp": "NTT Communications Corporation",
-   "city": "Utsunomiya",
-   "ping": 12,
-   "speed": 8836075,
-   "name": "JP-01 🇯🇵 Utsunomiya NTT Communications"
-  },
-  {
-   "rank": 2,
-   "tier": "B",
-   "ip": "110.67.14.151",
-   "isp": "Sony Network Communications Inc",
-   "city": "Funabashi",
-   "ping": 2,
-   "speed": 580023331,
-   "name": "JP-02 🇯🇵 Funabashi Sony Network"
-  },
-  {
-   "rank": 3,
-   "tier": "B",
-   "ip": "153.174.22.211",
-   "isp": "NTT Communications Corporation",
-   "city": "Osaka",
-   "ping": 6,
-   "speed": 48192282,
-   "name": "JP-03 🇯🇵 Osaka NTT Communications"
-  },
-  {
-   "rank": 4,
-   "tier": "B",
-   "ip": "61.115.150.224",
-   "isp": "CTK",
-   "city": "Tomobuchichō",
-   "ping": 13,
-   "speed": 248545675,
-   "name": "JP-04 🇯🇵 Tomobuchich CTK"
-  },
-  {
-   "rank": 5,
-   "tier": "A",
    "ip": "114.181.1.252",
    "isp": "NTT Communications Corporation",
    "city": "Nakatehara",
    "ping": 5,
-   "speed": 194682729,
-   "name": "JP-05 🇯🇵 Nakatehara NTT Communications"
+   "speed": 202696446,
+   "name": "JP-01 🇯🇵 Nakatehara NTT Communications"
   },
   {
-   "rank": 6,
-   "tier": "A",
-   "ip": "116.94.164.217",
-   "isp": "QTnet, Inc.",
-   "city": "Fukuoka",
-   "ping": 17,
-   "speed": 52003329,
-   "name": "JP-06 🇯🇵 Fukuoka QTnet"
-  },
-  {
-   "rank": 7,
+   "rank": 2,
    "tier": "B",
-   "ip": "42.146.135.190",
-   "isp": "JCOM Co., Ltd.",
-   "city": "Asagayakita",
-   "ping": 396,
-   "speed": 28961434,
-   "name": "JP-07 🇯🇵 Asagayakita JCOM"
+   "ip": "118.156.130.103",
+   "isp": "Kddi Corporation",
+   "city": "Maenochō",
+   "ping": 4,
+   "speed": 466347285,
+   "name": "JP-02 🇯🇵 Maenoch Kddi"
   },
   {
-   "rank": 8,
+   "rank": 3,
+   "tier": "B",
+   "ip": "122.197.64.42",
+   "isp": "SUTV",
+   "city": "Kyoto",
+   "ping": 14,
+   "speed": 240973363,
+   "name": "JP-03 🇯🇵 Kyoto SUTV"
+  },
+  {
+   "rank": 4,
    "tier": "A",
    "ip": "115.179.206.241",
    "isp": "ARTERIA Networks Corporation",
    "city": "Minaminagasaki",
    "ping": 16,
    "speed": 276916257,
-   "name": "JP-08 🇯🇵 Minaminagasaki ARTERIA Networks"
+   "name": "JP-04 🇯🇵 Minaminagasaki ARTERIA Networks"
+  },
+  {
+   "rank": 5,
+   "tier": "B",
+   "ip": "116.82.239.43",
+   "isp": "Sony Network Communications Inc",
+   "city": "Nagoya",
+   "ping": 9,
+   "speed": 322910932,
+   "name": "JP-05 🇯🇵 Nagoya Sony Network"
+  },
+  {
+   "rank": 6,
+   "tier": "B",
+   "ip": "121.81.4.205",
+   "isp": "OPTAGE Inc.",
+   "city": "Kyoto",
+   "ping": 2,
+   "speed": 268693397,
+   "name": "JP-06 🇯🇵 Kyoto OPTAGE"
+  },
+  {
+   "rank": 7,
+   "tier": "B",
+   "ip": "124.32.30.64",
+   "isp": "ARTERIA Networks Corporation",
+   "city": "Higashiosaka",
+   "ping": 3,
+   "speed": 267419324,
+   "name": "JP-07 🇯🇵 Higashiosaka ARTERIA Networks"
+  },
+  {
+   "rank": 8,
+   "tier": "B",
+   "ip": "27.91.151.160",
+   "isp": "Kddi Corporation",
+   "city": "Minamimagome",
+   "ping": 5,
+   "speed": 184249820,
+   "name": "JP-08 🇯🇵 Minamimagome Kddi"
   },
   {
    "rank": 9,
-   "tier": "A",
-   "ip": "218.112.71.240",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 6,
-   "speed": 474066968,
-   "name": "JP-09 🇯🇵 Minato SoftBank"
+   "tier": "B",
+   "ip": "183.176.251.121",
+   "isp": "STNet, Incorporated",
+   "city": "Tokushima",
+   "ping": 5,
+   "speed": 93725977,
+   "name": "JP-09 🇯🇵 Tokushima STNet Incorporated"
   },
   {
    "rank": 10,
-   "tier": "A",
-   "ip": "157.65.157.141",
-   "isp": "NTT PC Communications, Inc.",
-   "city": "Chiyoda City",
-   "ping": 9,
-   "speed": 93737707,
-   "name": "JP-10 🇯🇵 Chiyoda City NTT PC"
-  },
-  {
-   "rank": 11,
    "tier": "B",
-   "ip": "133.218.25.217",
-   "isp": "Internet Initiative Japan Inc.",
-   "city": "Gifu",
-   "ping": 15,
-   "speed": 610173689,
-   "name": "JP-11 🇯🇵 Gifu Internet Initiative"
-  },
-  {
-   "rank": 12,
-   "tier": "B",
-   "ip": "121.113.6.228",
-   "isp": "NTT Communications Corporation",
-   "city": "Hōyachō",
-   "ping": 9999,
-   "speed": 32279852,
-   "name": "JP-12 🇯🇵 H yach NTT Communications"
+   "ip": "60.126.0.2",
+   "isp": "SoftBank Corp.",
+   "city": "Minato-ku",
+   "ping": 6,
+   "speed": 50176600,
+   "name": "JP-10 🇯🇵 Minato-ku SoftBank"
   }
  ],
  "purity_cache": {
@@ -5839,12 +5819,212 @@
    "countryCode": "JP",
    "city": "Minato-ku",
    "regionName": "Tokyo"
+  },
+  "27.91.151.160": {
+   "query": "27.91.151.160",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Minamimagome",
+   "regionName": "Tokyo"
+  },
+  "159.28.242.14": {
+   "query": "159.28.242.14",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Arakawa",
+   "regionName": "Tokyo"
+  },
+  "60.143.120.123": {
+   "query": "60.143.120.123",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Minato-ku",
+   "regionName": "Tokyo"
+  },
+  "182.164.53.248": {
+   "query": "182.164.53.248",
+   "proxy": false,
+   "hosting": false,
+   "isp": "OPTAGE Inc.",
+   "org": "K-Opticom Corporation",
+   "countryCode": "JP",
+   "city": "Kobe",
+   "regionName": "Hyōgo"
+  },
+  "121.81.4.205": {
+   "query": "121.81.4.205",
+   "proxy": true,
+   "hosting": false,
+   "isp": "OPTAGE Inc.",
+   "org": "K-Opticom Corporation",
+   "countryCode": "JP",
+   "city": "Kyoto",
+   "regionName": "Kyoto"
+  },
+  "36.12.244.203": {
+   "query": "36.12.244.203",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Igusa",
+   "regionName": "Tokyo"
+  },
+  "61.23.225.137": {
+   "query": "61.23.225.137",
+   "proxy": false,
+   "hosting": false,
+   "isp": "JCOM Co., Ltd.",
+   "org": "Jupiter Telecommunication Co. Ltd",
+   "countryCode": "JP",
+   "city": "Tokorozawa",
+   "regionName": "Saitama"
+  },
+  "106.139.165.4": {
+   "query": "106.139.165.4",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Hōyachō",
+   "regionName": "Tokyo"
+  },
+  "60.135.165.23": {
+   "query": "60.135.165.23",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Minato-ku",
+   "regionName": "Tokyo"
+  },
+  "115.163.220.163": {
+   "query": "115.163.220.163",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Kōnan",
+   "regionName": "Kanagawa"
+  },
+  "133.32.133.240": {
+   "query": "133.32.133.240",
+   "proxy": true,
+   "hosting": false,
+   "isp": "ARTERIA Networks Corporation",
+   "org": "",
+   "countryCode": "JP",
+   "city": "Tokyo",
+   "regionName": "Tokyo"
+  },
+  "122.132.29.168": {
+   "query": "122.132.29.168",
+   "proxy": false,
+   "hosting": false,
+   "isp": "NEC BIGLOBE Ltd.",
+   "org": "BIGLOBE",
+   "countryCode": "JP",
+   "city": "Kuji Shi",
+   "regionName": "Iwate"
+  },
+  "111.105.118.38": {
+   "query": "111.105.118.38",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Kyoto",
+   "regionName": "Kyoto"
+  },
+  "126.214.255.206": {
+   "query": "126.214.255.206",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "124.35.165.239": {
+   "query": "124.35.165.239",
+   "proxy": false,
+   "hosting": false,
+   "isp": "UCOM Corp.",
+   "org": "broadgate",
+   "countryCode": "JP",
+   "city": "Tokyo",
+   "regionName": "Tokyo"
+  },
+  "175.129.117.170": {
+   "query": "175.129.117.170",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Shimotakaido",
+   "regionName": "Tokyo"
+  },
+  "203.135.231.8": {
+   "query": "203.135.231.8",
+   "proxy": true,
+   "hosting": false,
+   "isp": "QTnet, Inc.",
+   "org": "Kyushu Telecommunication Network Co., Inc.",
+   "countryCode": "JP",
+   "city": "Kumamoto",
+   "regionName": "Kumamoto"
+  },
+  "133.165.233.197": {
+   "query": "133.165.233.197",
+   "proxy": true,
+   "hosting": false,
+   "isp": "NSK Co., Ltd.",
+   "org": "Toshiba Corporation",
+   "countryCode": "JP",
+   "city": "Kanazawa",
+   "regionName": "Ishikawa"
+  },
+  "221.245.60.21": {
+   "query": "221.245.60.21",
+   "proxy": false,
+   "hosting": false,
+   "isp": "UCOM Corp.",
+   "org": "broadgate",
+   "countryCode": "JP",
+   "city": "Yokohama",
+   "regionName": "Kanagawa"
+  },
+  "92.203.90.42": {
+   "query": "92.203.90.42",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Ōnojō",
+   "regionName": "Fukuoka"
   }
  },
  "stability": {
   "115.179.206.241": {
-   "passes": 1,
-   "last_gen": "2026-12-11 03:24 CST"
+   "passes": 2,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "121.103.60.56": {
    "passes": 1,
@@ -5864,7 +6044,7 @@
   },
   "103.152.178.63": {
    "passes": 0,
-   "last_gen": "2026-12-11 03:24 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "39.110.155.139": {
    "passes": 1,
@@ -5879,8 +6059,8 @@
    "last_gen": "2026-12-09 19:51 CST"
   },
   "220.57.96.201": {
-   "passes": 1,
-   "last_gen": "2026-12-09 19:51 CST"
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "42.144.229.118": {
    "passes": 0,
@@ -5900,11 +6080,11 @@
   },
   "126.88.122.179": {
    "passes": 0,
-   "last_gen": "2026-12-10 22:24 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "118.156.130.103": {
-   "passes": 3,
-   "last_gen": "2026-12-10 21:10 CST"
+   "passes": 4,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "182.20.240.27": {
    "passes": 2,
@@ -6160,7 +6340,7 @@
   },
   "111.217.28.105": {
    "passes": 0,
-   "last_gen": "2026-12-10 07:15 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "59.138.156.229": {
    "passes": 1,
@@ -6287,8 +6467,8 @@
    "last_gen": "2026-12-11 00:24 CST"
   },
   "60.126.0.2": {
-   "passes": 0,
-   "last_gen": "2026-12-11 01:24 CST"
+   "passes": 1,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "153.125.21.183": {
    "passes": 1,
@@ -6536,11 +6716,11 @@
   },
   "59.135.146.174": {
    "passes": 0,
-   "last_gen": "2026-12-10 20:10 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "122.197.64.42": {
-   "passes": 2,
-   "last_gen": "2026-12-10 14:09 CST"
+   "passes": 3,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "106.157.175.170": {
    "passes": 0,
@@ -6636,7 +6816,7 @@
   },
   "180.198.151.58": {
    "passes": 0,
-   "last_gen": "2026-12-10 15:39 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "118.153.226.74": {
    "passes": 0,
@@ -6915,8 +7095,8 @@
    "last_gen": "2026-12-10 17:09 CST"
   },
   "124.32.30.64": {
-   "passes": 0,
-   "last_gen": "2026-12-10 17:09 CST"
+   "passes": 1,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "113.153.21.92": {
    "passes": 1,
@@ -7127,8 +7307,8 @@
    "last_gen": "2026-12-10 19:10 CST"
   },
   "183.176.251.121": {
-   "passes": 0,
-   "last_gen": "2026-12-10 19:10 CST"
+   "passes": 1,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "60.134.20.213": {
    "passes": 1,
@@ -7219,8 +7399,8 @@
    "last_gen": "2026-12-10 19:39 CST"
   },
   "126.163.99.21": {
-   "passes": 1,
-   "last_gen": "2026-12-10 19:39 CST"
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "110.135.220.7": {
    "passes": 2,
@@ -7235,8 +7415,8 @@
    "last_gen": "2026-12-10 19:39 CST"
   },
   "60.68.172.110": {
-   "passes": 1,
-   "last_gen": "2026-12-10 20:10 CST"
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "60.111.252.5": {
    "passes": 1,
@@ -7495,8 +7675,8 @@
    "last_gen": "2026-12-10 21:55 CST"
   },
   "116.82.239.43": {
-   "passes": 1,
-   "last_gen": "2026-12-10 21:55 CST"
+   "passes": 2,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "60.138.1.54": {
    "passes": 1,
@@ -7536,7 +7716,7 @@
   },
   "219.109.207.164": {
    "passes": 0,
-   "last_gen": "2026-12-11 02:24 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "115.38.110.27": {
    "passes": 1,
@@ -7564,7 +7744,7 @@
   },
   "106.167.105.154": {
    "passes": 0,
-   "last_gen": "2026-12-11 02:54 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "118.237.36.183": {
    "passes": 1,
@@ -7675,8 +7855,8 @@
    "last_gen": "2026-12-10 23:24 CST"
   },
   "118.156.88.5": {
-   "passes": 1,
-   "last_gen": "2026-12-10 23:24 CST"
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "60.95.67.209": {
    "passes": 0,
@@ -7708,7 +7888,7 @@
   },
   "42.127.196.215": {
    "passes": 0,
-   "last_gen": "2026-12-10 23:24 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "175.129.80.214": {
    "passes": 0,
@@ -7723,8 +7903,8 @@
    "last_gen": "2026-12-11 00:54 CST"
   },
   "114.181.1.252": {
-   "passes": 2,
-   "last_gen": "2026-12-11 03:24 CST"
+   "passes": 3,
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "116.94.164.217": {
    "passes": 2,
@@ -7784,7 +7964,7 @@
   },
   "113.154.84.113": {
    "passes": 0,
-   "last_gen": "2026-12-11 00:24 CST"
+   "last_gen": "2026-12-11 03:54 CST"
   },
   "180.200.18.11": {
    "passes": 0,
@@ -8045,6 +8225,82 @@
   "133.218.25.217": {
    "passes": 1,
    "last_gen": "2026-12-11 03:24 CST"
+  },
+  "182.164.53.248": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "124.35.165.239": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "221.245.60.21": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "61.23.225.137": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "122.132.29.168": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "159.28.242.14": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "175.129.117.170": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "121.81.4.205": {
+   "passes": 1,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "106.139.165.4": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "60.143.120.123": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "36.12.244.203": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "27.91.151.160": {
+   "passes": 1,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "126.214.255.206": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "126.34.190.224": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "115.163.220.163": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "111.105.118.38": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "60.135.165.23": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "92.203.90.42": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
+  },
+  "203.135.231.8": {
+   "passes": 0,
+   "last_gen": "2026-12-11 03:54 CST"
   }
  }
 }
