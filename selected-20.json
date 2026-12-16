@@ -1,212 +1,182 @@
 {
- "generated_at": "2026-12-16 17:25 CST",
+ "generated_at": "2026-12-16 17:54 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 108,
- "jp_pool": 35,
+ "union_total": 102,
+ "jp_pool": 30,
  "tier_a": 6,
- "tier_b": 14,
+ "tier_b": 11,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
-   "tier": "A",
-   "ip": "106.157.225.148",
-   "isp": "Kddi Corporation",
-   "city": "Odawara",
-   "ping": 6,
-   "speed": 755742942,
-   "name": "JP-01 🇯🇵 Odawara Kddi"
-  },
-  {
-   "rank": 2,
    "tier": "A",
    "ip": "121.2.124.153",
    "isp": "Sony Network Communications Inc",
    "city": "Makuharihongo",
    "ping": 9,
    "speed": 51529505,
-   "name": "JP-02 🇯🇵 Makuharihongo Sony Network"
+   "name": "JP-01 🇯🇵 Makuharihongo Sony Network"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "tier": "A",
    "ip": "203.180.76.87",
    "isp": "Internet Initiative Japan Inc.",
    "city": "Asahikawa",
    "ping": 15,
    "speed": 91833664,
-   "name": "JP-03 🇯🇵 Asahikawa Internet Initiative"
+   "name": "JP-02 🇯🇵 Asahikawa Internet Initiative"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "tier": "A",
    "ip": "124.45.20.20",
    "isp": "NTT-ME Corporation",
    "city": "Chiyoda City",
    "ping": 30,
    "speed": 33832956,
-   "name": "JP-04 🇯🇵 Chiyoda City NTT-ME"
+   "name": "JP-03 🇯🇵 Chiyoda City NTT-ME"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "tier": "A",
    "ip": "119.228.157.22",
    "isp": "OPTAGE Inc.",
    "city": "Neyagawa",
    "ping": 2,
    "speed": 442272766,
-   "name": "JP-05 🇯🇵 Neyagawa OPTAGE"
+   "name": "JP-04 🇯🇵 Neyagawa OPTAGE"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "tier": "B",
    "ip": "59.138.156.229",
    "isp": "Kddi Corporation",
    "city": "Tokyo",
    "ping": 2,
    "speed": 937740276,
-   "name": "JP-06 🇯🇵 Tokyo Kddi"
+   "name": "JP-05 🇯🇵 Tokyo Kddi"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "tier": "B",
    "ip": "27.120.147.171",
    "isp": "STNet, Incorporated",
    "city": "Tokushima",
    "ping": 4,
    "speed": 677791432,
-   "name": "JP-07 🇯🇵 Tokushima STNet Incorporated"
+   "name": "JP-06 🇯🇵 Tokushima STNet Incorporated"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "tier": "B",
    "ip": "36.13.6.150",
    "isp": "Kddi Corporation",
    "city": "Asaka",
    "ping": 4,
    "speed": 81509083,
-   "name": "JP-08 🇯🇵 Asaka Kddi"
+   "name": "JP-07 🇯🇵 Asaka Kddi"
   },
   {
-   "rank": 9,
-   "tier": "B",
-   "ip": "61.86.247.145",
-   "isp": "Kintetsu Cable Network Co., Ltd.",
-   "city": "Kyoto",
-   "ping": 5,
-   "speed": 167467947,
-   "name": "JP-09 🇯🇵 Kyoto Kintetsu Cable"
-  },
-  {
-   "rank": 10,
+   "rank": 8,
    "tier": "B",
    "ip": "221.103.116.184",
    "isp": "SoftBank Corp.",
    "city": "Matsushige",
    "ping": 9,
    "speed": 332539533,
-   "name": "JP-10 🇯🇵 Matsushige SoftBank"
+   "name": "JP-08 🇯🇵 Matsushige SoftBank"
   },
   {
-   "rank": 11,
+   "rank": 9,
    "tier": "B",
    "ip": "221.132.110.237",
    "isp": "ICC Corporation",
    "city": "Ichinomiya",
    "ping": 9999,
    "speed": 90245604,
-   "name": "JP-11 🇯🇵 Ichinomiya ICC"
+   "name": "JP-09 🇯🇵 Ichinomiya ICC"
   },
   {
-   "rank": 12,
+   "rank": 10,
    "tier": "A",
    "ip": "210.1.186.182",
    "isp": "ITEC HANKYU HANSHIN CO., LTD.",
    "city": "Amagasaki",
    "ping": 14,
    "speed": 97198769,
-   "name": "JP-12 🇯🇵 Amagasaki ITEC HANKYU"
+   "name": "JP-10 🇯🇵 Amagasaki ITEC HANKYU"
   },
   {
-   "rank": 13,
+   "rank": 11,
    "tier": "B",
    "ip": "118.156.88.5",
    "isp": "Kddi Corporation",
    "city": "Chiyoda City",
    "ping": 3,
    "speed": 905975345,
-   "name": "JP-13 🇯🇵 Chiyoda City Kddi"
+   "name": "JP-11 🇯🇵 Chiyoda City Kddi"
   },
   {
-   "rank": 14,
+   "rank": 12,
    "tier": "B",
    "ip": "153.210.67.139",
    "isp": "NTT Communications Corporation",
    "city": "Sendai",
    "ping": 9,
    "speed": 423957542,
-   "name": "JP-14 🇯🇵 Sendai NTT Communications"
+   "name": "JP-12 🇯🇵 Sendai NTT Communications"
   },
   {
-   "rank": 15,
+   "rank": 13,
    "tier": "B",
    "ip": "124.209.182.165",
    "isp": "DION (KDDI CORPORATION)",
    "city": "Ikegami",
    "ping": 9,
    "speed": 90943099,
-   "name": "JP-15 🇯🇵 Ikegami DION KDDI"
+   "name": "JP-13 🇯🇵 Ikegami DION KDDI"
   },
   {
-   "rank": 16,
-   "tier": "B",
-   "ip": "61.245.205.8",
-   "isp": "San-in Cable Vision CO., LTD",
-   "city": "Matsue",
-   "ping": 10,
-   "speed": 29931156,
-   "name": "JP-16 🇯🇵 Matsue San-in Cable"
+   "rank": 14,
+   "tier": "A",
+   "ip": "114.159.183.130",
+   "isp": "NTT Communications Corporation",
+   "city": "Aomori",
+   "ping": 36,
+   "speed": 191394801,
+   "name": "JP-14 🇯🇵 Aomori NTT Communications"
   },
   {
-   "rank": 17,
+   "rank": 15,
    "tier": "B",
    "ip": "60.114.227.48",
    "isp": "SoftBank Corp.",
    "city": "Minato-ku",
    "ping": 13,
    "speed": 227225403,
-   "name": "JP-17 🇯🇵 Minato-ku SoftBank"
+   "name": "JP-15 🇯🇵 Minato-ku SoftBank"
   },
   {
-   "rank": 18,
-   "tier": "B",
-   "ip": "153.194.200.162",
-   "isp": "NTT Communications Corporation",
-   "city": "Ōtsu",
-   "ping": 9,
-   "speed": 323064467,
-   "name": "JP-18 🇯🇵 tsu NTT Communications"
-  },
-  {
-   "rank": 19,
+   "rank": 16,
    "tier": "B",
    "ip": "92.203.77.135",
    "isp": "Sony Network Communications Inc",
    "city": "Fukuoka",
    "ping": 17,
    "speed": 833279558,
-   "name": "JP-19 🇯🇵 Fukuoka Sony Network"
+   "name": "JP-16 🇯🇵 Fukuoka Sony Network"
   },
   {
-   "rank": 20,
+   "rank": 17,
    "tier": "B",
    "ip": "180.5.103.145",
    "isp": "NTT Communications Corporation",
    "city": "Kawaguchi",
    "ping": 18,
    "speed": 223252932,
-   "name": "JP-20 🇯🇵 Kawaguchi NTT Communications"
+   "name": "JP-17 🇯🇵 Kawaguchi NTT Communications"
   }
  ],
  "purity_cache": {
@@ -6213,8 +6183,8 @@
  },
  "stability": {
   "36.13.6.150": {
-   "passes": 26,
-   "last_gen": "2026-12-16 17:25 CST"
+   "passes": 27,
+   "last_gen": "2026-12-16 17:54 CST"
   },
   "149.54.231.94": {
    "passes": 21,
@@ -6224,6 +6194,10 @@
    "passes": 17,
    "last_gen": "2026-12-16 14:25 CST"
   },
+  "221.132.110.237": {
+   "passes": 17,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
   "133.218.182.132": {
    "passes": 16,
    "last_gen": "2026-12-16 06:25 CST"
@@ -6231,10 +6205,6 @@
   "126.216.148.248": {
    "passes": 16,
    "last_gen": "2026-12-16 13:55 CST"
-  },
-  "221.132.110.237": {
-   "passes": 16,
-   "last_gen": "2026-12-16 17:25 CST"
   },
   "60.138.10.206": {
    "passes": 15,
@@ -6272,6 +6242,14 @@
    "passes": 11,
    "last_gen": "2026-12-16 16:25 CST"
   },
+  "121.2.124.153": {
+   "passes": 11,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "124.45.20.20": {
+   "passes": 11,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
   "61.115.150.224": {
    "passes": 10,
    "last_gen": "2026-12-13 19:24 CST"
@@ -6287,14 +6265,6 @@
   "220.211.197.13": {
    "passes": 10,
    "last_gen": "2026-12-16 13:25 CST"
-  },
-  "121.2.124.153": {
-   "passes": 10,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "124.45.20.20": {
-   "passes": 10,
-   "last_gen": "2026-12-16 17:25 CST"
   },
   "126.5.127.86": {
    "passes": 9,
@@ -6324,6 +6294,10 @@
    "passes": 9,
    "last_gen": "2026-12-16 17:25 CST"
   },
+  "203.180.76.87": {
+   "passes": 9,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
   "58.189.104.78": {
    "passes": 8,
    "last_gen": "2026-12-12 12:54 CST"
@@ -6347,10 +6321,6 @@
   "175.131.94.111": {
    "passes": 8,
    "last_gen": "2026-12-16 14:25 CST"
-  },
-  "203.180.76.87": {
-   "passes": 8,
-   "last_gen": "2026-12-16 17:25 CST"
   },
   "112.138.220.176": {
    "passes": 7,
@@ -6408,6 +6378,14 @@
    "passes": 7,
    "last_gen": "2026-12-16 16:54 CST"
   },
+  "119.228.157.22": {
+   "passes": 7,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "221.103.116.184": {
+   "passes": 7,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
   "14.101.210.162": {
    "passes": 6,
    "last_gen": "2026-12-12 14:24 CST"
@@ -6463,14 +6441,6 @@
   "14.132.78.48": {
    "passes": 6,
    "last_gen": "2026-12-16 16:54 CST"
-  },
-  "119.228.157.22": {
-   "passes": 6,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "221.103.116.184": {
-   "passes": 6,
-   "last_gen": "2026-12-16 17:25 CST"
   },
   "124.213.89.80": {
    "passes": 5,
@@ -6607,6 +6577,14 @@
   "42.125.79.202": {
    "passes": 5,
    "last_gen": "2026-12-16 16:25 CST"
+  },
+  "27.120.147.171": {
+   "passes": 5,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "59.138.156.229": {
+   "passes": 5,
+   "last_gen": "2026-12-16 17:54 CST"
   },
   "114.181.1.252": {
    "passes": 4,
@@ -6835,18 +6813,6 @@
   "221.112.188.5": {
    "passes": 4,
    "last_gen": "2026-12-16 16:54 CST"
-  },
-  "27.120.147.171": {
-   "passes": 4,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "59.138.156.229": {
-   "passes": 4,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "106.157.225.148": {
-   "passes": 4,
-   "last_gen": "2026-12-16 17:25 CST"
   },
   "153.195.157.58": {
    "passes": 3,
@@ -7687,6 +7653,22 @@
   "126.1.166.181": {
    "passes": 2,
    "last_gen": "2026-12-16 16:54 CST"
+  },
+  "210.1.186.182": {
+   "passes": 2,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "118.156.88.5": {
+   "passes": 2,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "153.210.67.139": {
+   "passes": 2,
+   "last_gen": "2026-12-16 17:54 CST"
+  },
+  "124.209.182.165": {
+   "passes": 2,
+   "last_gen": "2026-12-16 17:54 CST"
   },
   "150.31.151.237": {
    "passes": 1,
@@ -8596,21 +8578,9 @@
    "passes": 1,
    "last_gen": "2026-12-16 16:54 CST"
   },
-  "210.1.186.182": {
+  "114.159.183.130": {
    "passes": 1,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "118.156.88.5": {
-   "passes": 1,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "153.210.67.139": {
-   "passes": 1,
-   "last_gen": "2026-12-16 17:25 CST"
-  },
-  "124.209.182.165": {
-   "passes": 1,
-   "last_gen": "2026-12-16 17:25 CST"
+   "last_gen": "2026-12-16 17:54 CST"
   }
  }
 }
