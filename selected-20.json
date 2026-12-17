@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17 08:42 CST",
+ "generated_at": "2026-12-17 09:17 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 101,
- "jp_pool": 23,
+ "union_total": 102,
+ "jp_pool": 24,
  "tier_a": 2,
- "tier_b": 9,
+ "tier_b": 13,
  "live_checked": true,
  "nodes": [
   {
@@ -25,98 +25,138 @@
    "isp": "SoftBank Corp.",
    "city": "Minato",
    "ping": 6,
-   "speed": 87828361,
+   "speed": 76686683,
    "name": "JP-02 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 3,
-   "tier": "B",
-   "ip": "133.218.25.217",
-   "isp": "Internet Initiative Japan Inc.",
-   "city": "Gifu",
-   "ping": 15,
-   "speed": 574136598,
-   "name": "JP-03 🇯🇵 Gifu Internet Initiative"
-  },
-  {
-   "rank": 4,
-   "tier": "A",
-   "ip": "121.84.199.27",
-   "isp": "OPTAGE Inc.",
-   "city": "Ashiya",
-   "ping": 1,
-   "speed": 974759928,
-   "name": "JP-04 🇯🇵 Ashiya OPTAGE"
-  },
-  {
-   "rank": 5,
    "tier": "B",
    "ip": "222.14.54.111",
    "isp": "DION (KDDI CORPORATION)",
    "city": "Naha",
    "ping": 28,
    "speed": 749888782,
-   "name": "JP-05 🇯🇵 Naha DION KDDI"
+   "name": "JP-03 🇯🇵 Naha DION KDDI"
   },
   {
-   "rank": 6,
-   "tier": "A",
-   "ip": "115.179.206.241",
-   "isp": "ARTERIA Networks Corporation",
-   "city": "Minaminagasaki",
-   "ping": 19,
-   "speed": 200435803,
-   "name": "JP-06 🇯🇵 Minaminagasaki ARTERIA Networks"
+   "rank": 4,
+   "tier": "B",
+   "ip": "133.218.25.217",
+   "isp": "Internet Initiative Japan Inc.",
+   "city": "Gifu",
+   "ping": 30,
+   "speed": 135053280,
+   "name": "JP-04 🇯🇵 Gifu Internet Initiative"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "tier": "B",
    "ip": "219.104.35.195",
    "isp": "Sony Network Communications Inc.",
    "city": "Ōi",
    "ping": 2,
    "speed": 917789390,
-   "name": "JP-07 🇯🇵 i Sony Network"
+   "name": "JP-05 🇯🇵 i Sony Network"
+  },
+  {
+   "rank": 6,
+   "tier": "A",
+   "ip": "153.176.187.228",
+   "isp": "NTT Communications Corporation",
+   "city": "Nakano City",
+   "ping": 4,
+   "speed": 325290894,
+   "name": "JP-06 🇯🇵 Nakano City NTT Communications"
+  },
+  {
+   "rank": 7,
+   "tier": "A",
+   "ip": "115.179.168.109",
+   "isp": "ARTERIA Networks Corporation",
+   "city": "Chiyoda City",
+   "ping": 5,
+   "speed": 270628804,
+   "name": "JP-07 🇯🇵 Chiyoda City ARTERIA Networks"
   },
   {
    "rank": 8,
+   "tier": "B",
+   "ip": "207.65.222.121",
+   "isp": "Sony Network Communications Inc",
+   "city": "Wada",
+   "ping": 1,
+   "speed": 619531390,
+   "name": "JP-08 🇯🇵 Wada Sony Network"
+  },
+  {
+   "rank": 9,
+   "tier": "B",
+   "ip": "152.165.80.153",
+   "isp": "Sony Network Communications Inc.",
+   "city": "Abiko",
+   "ping": 3,
+   "speed": 304067083,
+   "name": "JP-09 🇯🇵 Abiko Sony Network"
+  },
+  {
+   "rank": 10,
+   "tier": "B",
+   "ip": "143.189.192.65",
+   "isp": "Sony Network Communications Inc.",
+   "city": "Atsugi",
+   "ping": 4,
+   "speed": 630078520,
+   "name": "JP-10 🇯🇵 Atsugi Sony Network"
+  },
+  {
+   "rank": 11,
    "tier": "B",
    "ip": "126.208.100.178",
    "isp": "SoftBank Corp.",
    "city": "Nirasaki",
    "ping": 5,
    "speed": 334702764,
-   "name": "JP-08 🇯🇵 Nirasaki SoftBank"
+   "name": "JP-11 🇯🇵 Nirasaki SoftBank"
   },
   {
-   "rank": 9,
+   "rank": 12,
    "tier": "B",
-   "ip": "60.147.198.161",
+   "ip": "221.49.38.126",
    "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 12,
-   "speed": 291575729,
-   "name": "JP-09 🇯🇵 Minato-ku SoftBank"
+   "city": "Minato",
+   "ping": 6,
+   "speed": 72686139,
+   "name": "JP-12 🇯🇵 Minato SoftBank"
   },
   {
-   "rank": 10,
+   "rank": 13,
+   "tier": "B",
+   "ip": "59.130.189.26",
+   "isp": "Chubu Telecommunications Company, Inc.",
+   "city": "Kakegawa",
+   "ping": 10,
+   "speed": 863018966,
+   "name": "JP-13 🇯🇵 Kakegawa Chubu Telecommunications"
+  },
+  {
+   "rank": 14,
    "tier": "B",
    "ip": "133.149.217.130",
    "isp": "ARTERIA Networks Corporation",
    "city": "Tokyo",
    "ping": 3,
    "speed": 720049824,
-   "name": "JP-10 🇯🇵 Tokyo ARTERIA Networks"
+   "name": "JP-14 🇯🇵 Tokyo ARTERIA Networks"
   },
   {
-   "rank": 11,
+   "rank": 15,
    "tier": "B",
    "ip": "36.2.156.176",
    "isp": "ARTERIA Networks Corporation",
    "city": "Tokyo",
    "ping": 12,
    "speed": 14554106,
-   "name": "JP-11 🇯🇵 Tokyo ARTERIA Networks"
+   "name": "JP-15 🇯🇵 Tokyo ARTERIA Networks"
   }
  ],
  "purity_cache": {
@@ -6534,6 +6574,18 @@
    "passes": 5,
    "last_gen": "2026-12-17 08:13 CST"
   },
+  "126.77.72.127": {
+   "passes": 5,
+   "last_gen": "2026-12-17 09:17 CST"
+  },
+  "133.218.25.217": {
+   "passes": 5,
+   "last_gen": "2026-12-17 09:17 CST"
+  },
+  "106.167.105.154": {
+   "passes": 5,
+   "last_gen": "2026-12-17 09:17 CST"
+  },
   "114.181.1.252": {
    "passes": 4,
    "last_gen": "2026-12-11 08:24 CST"
@@ -6717,18 +6769,6 @@
   "159.28.132.6": {
    "passes": 4,
    "last_gen": "2026-12-17 08:13 CST"
-  },
-  "126.77.72.127": {
-   "passes": 4,
-   "last_gen": "2026-12-17 08:42 CST"
-  },
-  "133.218.25.217": {
-   "passes": 4,
-   "last_gen": "2026-12-17 08:42 CST"
-  },
-  "106.167.105.154": {
-   "passes": 4,
-   "last_gen": "2026-12-17 08:42 CST"
   },
   "180.196.65.226": {
    "passes": 3,
@@ -7045,6 +7085,10 @@
   "221.133.107.110": {
    "passes": 3,
    "last_gen": "2026-12-17 07:10 CST"
+  },
+  "222.14.54.111": {
+   "passes": 3,
+   "last_gen": "2026-12-17 09:17 CST"
   },
   "126.62.85.165": {
    "passes": 2,
@@ -7558,13 +7602,9 @@
    "passes": 2,
    "last_gen": "2026-12-17 08:13 CST"
   },
-  "222.14.54.111": {
+  "219.104.35.195": {
    "passes": 2,
-   "last_gen": "2026-12-17 08:42 CST"
-  },
-  "121.84.199.27": {
-   "passes": 2,
-   "last_gen": "2026-12-17 08:42 CST"
+   "last_gen": "2026-12-17 09:17 CST"
   },
   "150.31.151.237": {
    "passes": 1,
@@ -8514,13 +8554,13 @@
    "passes": 1,
    "last_gen": "2026-12-17 08:13 CST"
   },
-  "115.179.206.241": {
+  "153.176.187.228": {
    "passes": 1,
-   "last_gen": "2026-12-17 08:42 CST"
+   "last_gen": "2026-12-17 09:17 CST"
   },
-  "219.104.35.195": {
+  "115.179.168.109": {
    "passes": 1,
-   "last_gen": "2026-12-17 08:42 CST"
+   "last_gen": "2026-12-17 09:17 CST"
   }
  }
 }
