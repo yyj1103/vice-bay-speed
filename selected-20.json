@@ -1,212 +1,112 @@
 {
- "generated_at": "2026-12-23 20:39 CST",
+ "generated_at": "2026-12-23 21:10 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 185,
- "jp_pool": 60,
- "tier_a": 15,
- "tier_b": 5,
+ "union_total": 102,
+ "jp_pool": 29,
+ "tier_a": 4,
+ "tier_b": 6,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
    "tier": "A",
-   "ip": "111.110.253.12",
-   "isp": "Kddi Corporation",
-   "city": "Higashi Ku",
-   "ping": 32,
-   "speed": 44586862,
-   "name": "JP-01 🇯🇵 Higashi Ku Kddi"
+   "ip": "180.18.82.27",
+   "isp": "NTT Communications Corporation",
+   "city": "Nagoya",
+   "ping": 5,
+   "speed": 209929799,
+   "name": "JP-01 🇯🇵 Nagoya NTT Communications"
   },
   {
    "rank": 2,
    "tier": "A",
-   "ip": "58.191.224.79",
-   "isp": "OPTAGE Inc.",
-   "city": "Sakai",
-   "ping": 3,
-   "speed": 418612411,
-   "name": "JP-02 🇯🇵 Sakai OPTAGE"
+   "ip": "223.219.1.70",
+   "isp": "NTT Communications Corporation",
+   "city": "Yokohama",
+   "ping": 5,
+   "speed": 116616494,
+   "name": "JP-02 🇯🇵 Yokohama NTT Communications"
   },
   {
    "rank": 3,
    "tier": "A",
-   "ip": "114.159.183.130",
+   "ip": "114.183.19.32",
    "isp": "NTT Communications Corporation",
-   "city": "Aomori",
-   "ping": 23,
-   "speed": 178886256,
-   "name": "JP-03 🇯🇵 Aomori NTT Communications"
+   "city": "Tokyo",
+   "ping": 6,
+   "speed": 93674396,
+   "name": "JP-03 🇯🇵 Tokyo NTT Communications"
   },
   {
    "rank": 4,
-   "tier": "B",
-   "ip": "216.153.126.191",
-   "isp": "Sony Network Communications Inc",
-   "city": "Sakai",
-   "ping": 4,
-   "speed": 270281106,
-   "name": "JP-04 🇯🇵 Sakai Sony Network"
+   "tier": "A",
+   "ip": "61.201.110.161",
+   "isp": "Open Data Network",
+   "city": "Tokyo",
+   "ping": 7,
+   "speed": 77153283,
+   "name": "JP-04 🇯🇵 Tokyo Open Data"
   },
   {
    "rank": 5,
-   "tier": "A",
-   "ip": "58.188.113.188",
-   "isp": "OPTAGE Inc.",
-   "city": "Osaka",
-   "ping": 5,
-   "speed": 2229894,
-   "name": "JP-05 🇯🇵 Osaka OPTAGE"
+   "tier": "B",
+   "ip": "103.152.178.63",
+   "isp": "Ayao Takata",
+   "city": "Tottori Shi",
+   "ping": 20,
+   "speed": 44458608,
+   "name": "JP-05 🇯🇵 Tottori Shi Ayao Takata"
   },
   {
    "rank": 6,
-   "tier": "A",
-   "ip": "182.166.35.138",
+   "tier": "B",
+   "ip": "112.69.10.38",
    "isp": "OPTAGE Inc.",
-   "city": "Higashiosaka",
+   "city": "Nishinomiya",
    "ping": 2,
-   "speed": 900170636,
-   "name": "JP-06 🇯🇵 Higashiosaka OPTAGE"
+   "speed": 374525395,
+   "name": "JP-06 🇯🇵 Nishinomiya OPTAGE"
   },
   {
    "rank": 7,
-   "tier": "A",
-   "ip": "114.181.167.143",
-   "isp": "NTT Communications Corporation",
-   "city": "Yokohama",
-   "ping": 5,
-   "speed": 199149489,
-   "name": "JP-07 🇯🇵 Yokohama NTT Communications"
+   "tier": "B",
+   "ip": "121.103.202.8",
+   "isp": "Sony Network Communications Inc.",
+   "city": "Mure",
+   "ping": 3,
+   "speed": 951336401,
+   "name": "JP-07 🇯🇵 Mure Sony Network"
   },
   {
    "rank": 8,
-   "tier": "A",
-   "ip": "219.126.126.102",
-   "isp": "TOKAI Communications Corporation",
-   "city": "Nakazato",
-   "ping": 35,
-   "speed": 18283152,
-   "name": "JP-08 🇯🇵 Nakazato TOKAI Communications"
+   "tier": "B",
+   "ip": "133.218.25.217",
+   "isp": "Internet Initiative Japan Inc.",
+   "city": "Gifu",
+   "ping": 116,
+   "speed": 219801852,
+   "name": "JP-08 🇯🇵 Gifu Internet Initiative"
   },
   {
    "rank": 9,
-   "tier": "A",
-   "ip": "101.141.69.95",
-   "isp": "OPTAGE Inc.",
-   "city": "Ashiya",
+   "tier": "B",
+   "ip": "219.104.140.68",
+   "isp": "Sony Network Communications Inc.",
+   "city": "Machida",
    "ping": 3,
-   "speed": 514021553,
-   "name": "JP-09 🇯🇵 Ashiya OPTAGE"
+   "speed": 977555187,
+   "name": "JP-09 🇯🇵 Machida Sony Network"
   },
   {
    "rank": 10,
-   "tier": "A",
-   "ip": "153.204.142.154",
-   "isp": "NTT Communications Corporation",
-   "city": "Utsukushigaoka",
-   "ping": 4,
-   "speed": 5961552,
-   "name": "JP-10 🇯🇵 Utsukushigaoka NTT Communications"
-  },
-  {
-   "rank": 11,
-   "tier": "A",
-   "ip": "126.62.77.28",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 5,
-   "speed": 86823816,
-   "name": "JP-11 🇯🇵 Minato SoftBank"
-  },
-  {
-   "rank": 12,
-   "tier": "A",
-   "ip": "106.157.225.148",
-   "isp": "Kddi Corporation",
-   "city": "Odawara",
-   "ping": 6,
-   "speed": 705984424,
-   "name": "JP-12 🇯🇵 Odawara Kddi"
-  },
-  {
-   "rank": 13,
-   "tier": "A",
-   "ip": "60.96.116.149",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 6,
-   "speed": 127229699,
-   "name": "JP-13 🇯🇵 Minato-ku SoftBank"
-  },
-  {
-   "rank": 14,
-   "tier": "A",
-   "ip": "150.246.239.234",
-   "isp": "Sony Network Communications Inc",
-   "city": "Nishinomiya",
-   "ping": 9,
-   "speed": 80123417,
-   "name": "JP-14 🇯🇵 Nishinomiya Sony Network"
-  },
-  {
-   "rank": 15,
-   "tier": "A",
-   "ip": "120.75.49.162",
-   "isp": "Sony Network Communications Inc",
-   "city": "Fujisawa",
-   "ping": 17,
-   "speed": 14017984,
-   "name": "JP-15 🇯🇵 Fujisawa Sony Network"
-  },
-  {
-   "rank": 16,
-   "tier": "A",
-   "ip": "217.178.141.118",
-   "isp": "Internet Multifeed CO.",
-   "city": "Tokyo",
-   "ping": 4,
-   "speed": 508215308,
-   "name": "JP-16 🇯🇵 Tokyo Internet Multifeed"
-  },
-  {
-   "rank": 17,
    "tier": "B",
-   "ip": "159.28.178.62",
-   "isp": "Sony Network Communications Inc",
-   "city": "Ichikawa",
-   "ping": 3,
-   "speed": 541777195,
-   "name": "JP-17 🇯🇵 Ichikawa Sony Network"
-  },
-  {
-   "rank": 18,
-   "tier": "B",
-   "ip": "126.60.161.188",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 3,
-   "speed": 87558137,
-   "name": "JP-18 🇯🇵 Minato SoftBank"
-  },
-  {
-   "rank": 19,
-   "tier": "B",
-   "ip": "27.91.189.226",
-   "isp": "Kddi Corporation",
-   "city": "Kawagishi",
-   "ping": 3,
-   "speed": 82505313,
-   "name": "JP-19 🇯🇵 Kawagishi Kddi"
-  },
-  {
-   "rank": 20,
-   "tier": "B",
-   "ip": "110.66.90.105",
-   "isp": "Sony Network Communications Inc",
-   "city": "Osaka",
-   "ping": 4,
-   "speed": 957330225,
-   "name": "JP-20 🇯🇵 Osaka Sony Network"
+   "ip": "144.91.151.96",
+   "isp": "Asahikawa Cable Television Co., Ltd.",
+   "city": "Asahikawa",
+   "ping": 30,
+   "speed": 62122303,
+   "name": "JP-10 🇯🇵 Asahikawa Asahikawa Cable"
   }
  ],
  "purity_cache": {
@@ -6684,6 +6584,10 @@
    "passes": 5,
    "last_gen": "2026-12-23 17:25 CST"
   },
+  "114.183.19.32": {
+   "passes": 5,
+   "last_gen": "2026-12-23 21:10 CST"
+  },
   "114.181.1.252": {
    "passes": 4,
    "last_gen": "2026-12-11 08:24 CST"
@@ -6908,13 +6812,17 @@
    "passes": 4,
    "last_gen": "2026-12-23 17:25 CST"
   },
-  "114.183.19.32": {
-   "passes": 4,
-   "last_gen": "2026-12-23 17:25 CST"
-  },
   "114.159.183.130": {
    "passes": 4,
    "last_gen": "2026-12-23 20:39 CST"
+  },
+  "223.219.1.70": {
+   "passes": 4,
+   "last_gen": "2026-12-23 21:10 CST"
+  },
+  "180.18.82.27": {
+   "passes": 4,
+   "last_gen": "2026-12-23 21:10 CST"
   },
   "180.196.65.226": {
    "passes": 3,
@@ -7180,21 +7088,9 @@
    "passes": 3,
    "last_gen": "2026-12-23 15:54 CST"
   },
-  "223.219.1.70": {
-   "passes": 3,
-   "last_gen": "2026-12-23 15:54 CST"
-  },
   "150.249.55.99": {
    "passes": 3,
    "last_gen": "2026-12-23 16:25 CST"
-  },
-  "180.18.82.27": {
-   "passes": 3,
-   "last_gen": "2026-12-23 19:09 CST"
-  },
-  "126.77.197.226": {
-   "passes": 3,
-   "last_gen": "2026-12-23 19:09 CST"
   },
   "60.103.48.50": {
    "passes": 3,
@@ -7597,10 +7493,6 @@
    "last_gen": "2026-12-23 20:10 CST"
   },
   "182.166.35.138": {
-   "passes": 2,
-   "last_gen": "2026-12-23 20:39 CST"
-  },
-  "58.188.113.188": {
    "passes": 2,
    "last_gen": "2026-12-23 20:39 CST"
   },
@@ -8611,6 +8503,14 @@
   "153.204.142.154": {
    "passes": 1,
    "last_gen": "2026-12-23 20:39 CST"
+  },
+  "61.201.110.161": {
+   "passes": 1,
+   "last_gen": "2026-12-23 21:10 CST"
+  },
+  "103.152.178.63": {
+   "passes": 1,
+   "last_gen": "2026-12-23 21:10 CST"
   }
  }
 }
