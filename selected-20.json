@@ -1,145 +1,465 @@
 {
- "generated_at": "2026-12-24 03:40 CST",
+ "generated_at": "2026-12-24 04:09 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 99,
- "jp_pool": 27,
- "tier_a": 4,
- "tier_b": 9,
+ "union_total": 101,
+ "jp_pool": 35,
+ "tier_a": 3,
+ "tier_b": 7,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
    "tier": "B",
-   "ip": "27.91.151.160",
-   "isp": "Kddi Corporation",
-   "city": "Minamimagome",
-   "ping": 3,
-   "speed": 172089886,
-   "name": "JP-01 🇯🇵 Minamimagome Kddi"
+   "ip": "180.94.254.30",
+   "isp": "Tonami System Solutions Co., Ltd.",
+   "city": "Takaoka",
+   "ping": 9,
+   "speed": 30328577,
+   "name": "JP-01 🇯🇵 Takaoka Tonami System"
   },
   {
    "rank": 2,
    "tier": "B",
-   "ip": "119.150.250.104",
-   "isp": "STNet, Incorporated",
-   "city": "Ikenobe",
-   "ping": 5,
-   "speed": 509786454,
-   "name": "JP-02 🇯🇵 Ikenobe STNet Incorporated"
+   "ip": "180.16.35.7",
+   "isp": "NTT Communications Corporation",
+   "city": "Fukuoka",
+   "ping": 19,
+   "speed": 287539844,
+   "name": "JP-02 🇯🇵 Fukuoka NTT Communications"
   },
   {
    "rank": 3,
    "tier": "A",
-   "ip": "128.28.108.203",
-   "isp": "NTT PC Communications, Inc.",
-   "city": "Kyoto",
-   "ping": 28,
-   "speed": 70031503,
-   "name": "JP-03 🇯🇵 Kyoto NTT PC"
+   "ip": "59.136.199.164",
+   "isp": "Kddi Corporation",
+   "city": "Funabashi",
+   "ping": 4,
+   "speed": 878575579,
+   "name": "JP-03 🇯🇵 Funabashi Kddi"
   },
   {
    "rank": 4,
    "tier": "A",
-   "ip": "58.188.113.188",
-   "isp": "OPTAGE Inc.",
-   "city": "Osaka",
-   "ping": 9999,
-   "speed": 2229894,
-   "name": "JP-04 🇯🇵 Osaka OPTAGE"
+   "ip": "113.153.86.227",
+   "isp": "DION (KDDI CORPORATION)",
+   "city": "Toyonaka",
+   "ping": 7,
+   "speed": 94069227,
+   "name": "JP-04 🇯🇵 Toyonaka DION KDDI"
   },
   {
    "rank": 5,
    "tier": "A",
-   "ip": "180.196.239.109",
-   "isp": "Chubu Telecommunications Company, Inc.",
-   "city": "Nagoya",
-   "ping": 7,
-   "speed": 285675025,
-   "name": "JP-05 🇯🇵 Nagoya Chubu Telecommunications"
+   "ip": "182.169.54.132",
+   "isp": "Sony Network Communications Inc",
+   "city": "Tokyo",
+   "ping": 9,
+   "speed": 541277856,
+   "name": "JP-05 🇯🇵 Tokyo Sony Network"
   },
   {
    "rank": 6,
-   "tier": "A",
-   "ip": "153.225.98.237",
-   "isp": "NTT Communications Corporation",
-   "city": "Fukuoka",
-   "ping": 13,
-   "speed": 69655219,
-   "name": "JP-06 🇯🇵 Fukuoka NTT Communications"
+   "tier": "B",
+   "ip": "59.129.176.190",
+   "isp": "Kddi Corporation",
+   "city": "Miyamae Ku",
+   "ping": 3,
+   "speed": 905461796,
+   "name": "JP-06 🇯🇵 Miyamae Ku Kddi"
   },
   {
    "rank": 7,
    "tier": "B",
-   "ip": "106.137.121.195",
-   "isp": "Kddi Corporation",
-   "city": "Nasushiobara",
-   "ping": 7,
-   "speed": 748894817,
-   "name": "JP-07 🇯🇵 Nasushiobara Kddi"
+   "ip": "60.142.245.177",
+   "isp": "SoftBank Corp.",
+   "city": "Minato-ku",
+   "ping": 5,
+   "speed": 411301101,
+   "name": "JP-07 🇯🇵 Minato-ku SoftBank"
   },
   {
    "rank": 8,
    "tier": "B",
-   "ip": "126.219.0.177",
+   "ip": "60.70.75.133",
    "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 12,
-   "speed": 253035744,
-   "name": "JP-08 🇯🇵 Minato SoftBank"
+   "city": "Nihonbashi-bakurochō",
+   "ping": 5,
+   "speed": 85618403,
+   "name": "JP-08 🇯🇵 Nihonbashi-bakuroch SoftBank"
   },
   {
    "rank": 9,
    "tier": "B",
-   "ip": "126.107.144.157",
+   "ip": "126.34.160.86",
    "isp": "SoftBank Corp.",
    "city": "Minato",
-   "ping": 13,
-   "speed": 199710041,
+   "ping": 14,
+   "speed": 443774612,
    "name": "JP-09 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 10,
    "tier": "B",
-   "ip": "59.135.18.252",
-   "isp": "DION (KDDI CORPORATION)",
-   "city": "Izumi Shi",
-   "ping": 22,
-   "speed": 411556238,
-   "name": "JP-10 🇯🇵 Izumi Shi DION KDDI"
-  },
-  {
-   "rank": 11,
-   "tier": "B",
-   "ip": "112.68.252.129",
-   "isp": "OPTAGE Inc.",
-   "city": "Hirakata",
-   "ping": 46,
-   "speed": 29229488,
-   "name": "JP-11 🇯🇵 Hirakata OPTAGE"
-  },
-  {
-   "rank": 12,
-   "tier": "B",
-   "ip": "149.54.231.94",
-   "isp": "ITEC HANKYU HANSHIN CO., LTD.",
-   "city": "Amagasaki",
-   "ping": 252,
-   "speed": 110075665,
-   "name": "JP-12 🇯🇵 Amagasaki ITEC HANKYU"
-  },
-  {
-   "rank": 13,
-   "tier": "B",
-   "ip": "124.45.20.8",
-   "isp": "NTT-ME Corporation",
-   "city": "Chiyoda City",
-   "ping": 29,
-   "speed": 47013222,
-   "name": "JP-13 🇯🇵 Chiyoda City NTT-ME"
+   "ip": "60.71.4.56",
+   "isp": "SoftBank Corp.",
+   "city": "Oyama",
+   "ping": 18,
+   "speed": 371972995,
+   "name": "JP-10 🇯🇵 Oyama SoftBank"
   }
  ],
  "purity_cache": {
+  "126.34.160.86": {
+   "query": "126.34.160.86",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "115.179.168.109": {
+   "query": "115.179.168.109",
+   "proxy": false,
+   "hosting": false,
+   "isp": "ARTERIA Networks Corporation",
+   "org": "Marubeni Access Solutions Inc.",
+   "countryCode": "JP",
+   "city": "Chiyoda City",
+   "regionName": "Tokyo"
+  },
+  "121.3.173.85": {
+   "query": "121.3.173.85",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc.",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Ebara",
+   "regionName": "Tokyo"
+  },
+  "115.179.206.241": {
+   "query": "115.179.206.241",
+   "proxy": false,
+   "hosting": false,
+   "isp": "ARTERIA Networks Corporation",
+   "org": "Marubeni Access Solutions Inc.",
+   "countryCode": "JP",
+   "city": "Minaminagasaki",
+   "regionName": "Tokyo"
+  },
+  "143.189.2.25": {
+   "query": "143.189.2.25",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Ichikawa",
+   "regionName": "Chiba"
+  },
+  "59.129.176.190": {
+   "query": "59.129.176.190",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Miyamae Ku",
+   "regionName": "Kanagawa"
+  },
+  "221.44.227.125": {
+   "query": "221.44.227.125",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "113.153.86.227": {
+   "query": "113.153.86.227",
+   "proxy": false,
+   "hosting": false,
+   "isp": "DION (KDDI CORPORATION)",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Toyonaka",
+   "regionName": "Osaka"
+  },
+  "116.12.3.63": {
+   "query": "116.12.3.63",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Community Network Center Incorporated.",
+   "org": "Community Network Center Inc.",
+   "countryCode": "JP",
+   "city": "Kasugai",
+   "regionName": "Aichi"
+  },
+  "59.136.199.164": {
+   "query": "59.136.199.164",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Funabashi",
+   "regionName": "Chiba"
+  },
+  "103.152.178.63": {
+   "query": "103.152.178.63",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Ayao Takata",
+   "org": "SDCC-East01",
+   "countryCode": "JP",
+   "city": "Tottori Shi",
+   "regionName": "Tottori"
+  },
+  "60.71.4.56": {
+   "query": "60.71.4.56",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Oyama",
+   "regionName": "Tochigi"
+  },
+  "133.149.94.55": {
+   "query": "133.149.94.55",
+   "proxy": true,
+   "hosting": false,
+   "isp": "om-nix",
+   "org": "Marubeni OKI Network Solutions Inc.",
+   "countryCode": "JP",
+   "city": "Tajimi",
+   "regionName": "Gifu"
+  },
+  "180.16.35.7": {
+   "query": "180.16.35.7",
+   "proxy": true,
+   "hosting": false,
+   "isp": "NTT Communications Corporation",
+   "org": "Open Computer Network",
+   "countryCode": "JP",
+   "city": "Fukuoka",
+   "regionName": "Fukuoka"
+  },
+  "58.188.113.188": {
+   "query": "58.188.113.188",
+   "proxy": false,
+   "hosting": false,
+   "isp": "OPTAGE Inc.",
+   "org": "K-Opticom Corporation",
+   "countryCode": "JP",
+   "city": "Osaka",
+   "regionName": "Osaka"
+  },
+  "59.138.6.89": {
+   "query": "59.138.6.89",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Kawaguchi",
+   "regionName": "Saitama"
+  },
+  "58.146.76.108": {
+   "query": "58.146.76.108",
+   "proxy": false,
+   "hosting": false,
+   "isp": "STARCAT Co ., LTD.",
+   "org": "STARCAT CABLE NETWORK Co ., LTD.",
+   "countryCode": "JP",
+   "city": "Nagoya",
+   "regionName": "Aichi"
+  },
+  "150.147.104.177": {
+   "query": "150.147.104.177",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Nagoya",
+   "regionName": "Aichi"
+  },
+  "133.114.223.195": {
+   "query": "133.114.223.195",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Japan Network Information Center",
+   "org": "So-net Service",
+   "countryCode": "JP",
+   "city": "Nishitawara",
+   "regionName": "Hyōgo"
+  },
+  "182.169.54.132": {
+   "query": "182.169.54.132",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Tokyo",
+   "regionName": "Tokyo"
+  },
+  "124.45.20.20": {
+   "query": "124.45.20.20",
+   "proxy": false,
+   "hosting": false,
+   "isp": "NTT-ME Corporation",
+   "org": "NTT-ME Corporation",
+   "countryCode": "JP",
+   "city": "Chiyoda City",
+   "regionName": "Tokyo"
+  },
+  "124.144.74.181": {
+   "query": "124.144.74.181",
+   "proxy": false,
+   "hosting": false,
+   "isp": "JCOM Co., Ltd.",
+   "org": "Jupiter Telecommunication Co. Ltd",
+   "countryCode": "JP",
+   "city": "Hanakoganei",
+   "regionName": "Tokyo"
+  },
+  "60.119.210.134": {
+   "query": "60.119.210.134",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Minato-ku",
+   "regionName": "Tokyo"
+  },
+  "113.145.237.167": {
+   "query": "113.145.237.167",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Kddi Corporation",
+   "org": "KDDI",
+   "countryCode": "JP",
+   "city": "Sobe",
+   "regionName": "Okinawa"
+  },
+  "118.105.78.215": {
+   "query": "118.105.78.215",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Chubu Telecommunications Company, Inc.",
+   "org": "Chubu Telecommunications Co., Inc.",
+   "countryCode": "JP",
+   "city": "Aisai",
+   "regionName": "Aichi"
+  },
+  "153.176.115.23": {
+   "query": "153.176.115.23",
+   "proxy": false,
+   "hosting": false,
+   "isp": "NTT Communications Corporation",
+   "org": "Open Computer Network",
+   "countryCode": "JP",
+   "city": "Utsunomiya",
+   "regionName": "Tochigi"
+  },
+  "126.235.215.236": {
+   "query": "126.235.215.236",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "180.94.254.30": {
+   "query": "180.94.254.30",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Tonami System Solutions Co., Ltd.",
+   "org": "TONAMI Transportation Co., Ltd.",
+   "countryCode": "JP",
+   "city": "Takaoka",
+   "regionName": "Toyama"
+  },
+  "60.70.75.133": {
+   "query": "60.70.75.133",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Nihonbashi-bakurochō",
+   "regionName": "Tokyo"
+  },
+  "131.213.227.243": {
+   "query": "131.213.227.243",
+   "proxy": false,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc.",
+   "org": "Sony Network Communications Inc.",
+   "countryCode": "JP",
+   "city": "Sapporo",
+   "regionName": "Hokkaido"
+  },
+  "60.142.245.177": {
+   "query": "60.142.245.177",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "Japan Nation-wide Network of Softbank Corp.",
+   "countryCode": "JP",
+   "city": "Minato-ku",
+   "regionName": "Tokyo"
+  },
+  "219.104.132.218": {
+   "query": "219.104.132.218",
+   "proxy": true,
+   "hosting": false,
+   "isp": "Sony Network Communications Inc.",
+   "org": "Japan Network Information Center",
+   "countryCode": "JP",
+   "city": "Yokohama",
+   "regionName": "Kanagawa"
+  },
+  "126.124.105.57": {
+   "query": "126.124.105.57",
+   "proxy": false,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "126.37.169.137": {
+   "query": "126.37.169.137",
+   "proxy": true,
+   "hosting": false,
+   "isp": "SoftBank Corp.",
+   "org": "SOFTBANK Corp",
+   "countryCode": "JP",
+   "city": "Minato",
+   "regionName": "Tokyo"
+  },
+  "59.170.124.46": {
+   "query": "59.170.124.46",
+   "proxy": true,
+   "hosting": false,
+   "isp": "JCOM Co., Ltd.",
+   "org": "JCOM Co., Ltd",
+   "countryCode": "JP",
+   "city": "Shioya",
+   "regionName": "Fukuoka"
+  },
   "126.107.144.157": {
    "query": "126.107.144.157",
    "proxy": true,
@@ -179,16 +499,6 @@
    "countryCode": "JP",
    "city": "Hirakata",
    "regionName": "Osaka"
-  },
-  "115.179.206.241": {
-   "query": "115.179.206.241",
-   "proxy": false,
-   "hosting": false,
-   "isp": "ARTERIA Networks Corporation",
-   "org": "Marubeni Access Solutions Inc.",
-   "countryCode": "JP",
-   "city": "Minaminagasaki",
-   "regionName": "Tokyo"
   },
   "27.121.20.90": {
    "query": "27.121.20.90",
@@ -239,16 +549,6 @@
    "countryCode": "JP",
    "city": "Nasushiobara",
    "regionName": "Tochigi"
-  },
-  "103.152.178.63": {
-   "query": "103.152.178.63",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Ayao Takata",
-   "org": "SDCC-East01",
-   "countryCode": "JP",
-   "city": "Tottori Shi",
-   "regionName": "Tottori"
   },
   "153.225.98.237": {
    "query": "153.225.98.237",
@@ -310,16 +610,6 @@
    "city": "Chiyoda City",
    "regionName": "Tokyo"
   },
-  "58.188.113.188": {
-   "query": "58.188.113.188",
-   "proxy": false,
-   "hosting": false,
-   "isp": "OPTAGE Inc.",
-   "org": "K-Opticom Corporation",
-   "countryCode": "JP",
-   "city": "Osaka",
-   "regionName": "Osaka"
-  },
   "118.156.88.5": {
    "query": "118.156.88.5",
    "proxy": true,
@@ -359,16 +649,6 @@
    "countryCode": "JP",
    "city": "Nagoya",
    "regionName": "Aichi"
-  },
-  "131.213.227.243": {
-   "query": "131.213.227.243",
-   "proxy": false,
-   "hosting": false,
-   "isp": "Sony Network Communications Inc.",
-   "org": "Sony Network Communications Inc.",
-   "countryCode": "JP",
-   "city": "Sapporo",
-   "regionName": "Hokkaido"
   },
   "222.8.219.52": {
    "query": "222.8.219.52",
@@ -460,16 +740,6 @@
    "city": "Nagoya",
    "regionName": "Aichi"
   },
-  "121.3.173.85": {
-   "query": "121.3.173.85",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Sony Network Communications Inc.",
-   "org": "Sony Network Communications Inc.",
-   "countryCode": "JP",
-   "city": "Ebara",
-   "regionName": "Tokyo"
-  },
   "119.230.62.232": {
    "query": "119.230.62.232",
    "proxy": true,
@@ -509,16 +779,6 @@
    "countryCode": "JP",
    "city": "Tokyo",
    "regionName": "Tokyo"
-  },
-  "60.71.4.56": {
-   "query": "60.71.4.56",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "Japan Nation-wide Network of Softbank Corp.",
-   "countryCode": "JP",
-   "city": "Oyama",
-   "regionName": "Tochigi"
   },
   "219.54.126.58": {
    "query": "219.54.126.58",
@@ -570,16 +830,6 @@
    "city": "Ichikawa",
    "regionName": "Chiba"
   },
-  "59.138.6.89": {
-   "query": "59.138.6.89",
-   "proxy": false,
-   "hosting": false,
-   "isp": "Kddi Corporation",
-   "org": "KDDI",
-   "countryCode": "JP",
-   "city": "Kawaguchi",
-   "regionName": "Saitama"
-  },
   "126.100.67.22": {
    "query": "126.100.67.22",
    "proxy": false,
@@ -603,16 +853,6 @@
   "60.77.130.119": {
    "query": "60.77.130.119",
    "proxy": false,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "Japan Nation-wide Network of Softbank Corp.",
-   "countryCode": "JP",
-   "city": "Minato-ku",
-   "regionName": "Tokyo"
-  },
-  "60.119.210.134": {
-   "query": "60.119.210.134",
-   "proxy": true,
    "hosting": false,
    "isp": "SoftBank Corp.",
    "org": "Japan Nation-wide Network of Softbank Corp.",
@@ -668,16 +908,6 @@
    "org": "Japan Nation-wide Network of Softbank Corp.",
    "countryCode": "JP",
    "city": "Minato-ku",
-   "regionName": "Tokyo"
-  },
-  "126.124.105.57": {
-   "query": "126.124.105.57",
-   "proxy": false,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "SOFTBANK Corp",
-   "countryCode": "JP",
-   "city": "Minato",
    "regionName": "Tokyo"
   },
   "153.170.49.78": {
@@ -1570,16 +1800,6 @@
    "city": "Ichikawa",
    "regionName": "Chiba"
   },
-  "113.145.237.167": {
-   "query": "113.145.237.167",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Kddi Corporation",
-   "org": "KDDI",
-   "countryCode": "JP",
-   "city": "Sobe",
-   "regionName": "Okinawa"
-  },
   "126.161.200.173": {
    "query": "126.161.200.173",
    "proxy": true,
@@ -1820,16 +2040,6 @@
    "city": "Ōmura",
    "regionName": "Nagasaki"
   },
-  "59.170.124.46": {
-   "query": "59.170.124.46",
-   "proxy": true,
-   "hosting": false,
-   "isp": "JCOM Co., Ltd.",
-   "org": "JCOM Co., Ltd",
-   "countryCode": "JP",
-   "city": "Shioya",
-   "regionName": "Fukuoka"
-  },
   "121.81.4.52": {
    "query": "121.81.4.52",
    "proxy": false,
@@ -1949,16 +2159,6 @@
    "countryCode": "JP",
    "city": "Nagoya",
    "regionName": "Aichi"
-  },
-  "180.16.35.7": {
-   "query": "180.16.35.7",
-   "proxy": true,
-   "hosting": false,
-   "isp": "NTT Communications Corporation",
-   "org": "Open Computer Network",
-   "countryCode": "JP",
-   "city": "Fukuoka",
-   "regionName": "Fukuoka"
   },
   "180.200.18.11": {
    "query": "180.200.18.11",
@@ -2820,16 +3020,6 @@
    "city": "Tokyo",
    "regionName": "Tokyo"
   },
-  "219.104.132.218": {
-   "query": "219.104.132.218",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Sony Network Communications Inc.",
-   "org": "Japan Network Information Center",
-   "countryCode": "JP",
-   "city": "Yokohama",
-   "regionName": "Kanagawa"
-  },
   "49.250.188.175": {
    "query": "49.250.188.175",
    "proxy": true,
@@ -3650,16 +3840,6 @@
    "city": "Shiginonishi",
    "regionName": "Osaka"
   },
-  "182.169.54.132": {
-   "query": "182.169.54.132",
-   "proxy": false,
-   "hosting": false,
-   "isp": "Sony Network Communications Inc",
-   "org": "Sony Network Communications Inc.",
-   "countryCode": "JP",
-   "city": "Tokyo",
-   "regionName": "Tokyo"
-  },
   "124.140.203.79": {
    "query": "124.140.203.79",
    "proxy": true,
@@ -4009,16 +4189,6 @@
    "countryCode": "JP",
    "city": "Kawasaki",
    "regionName": "Kanagawa"
-  },
-  "60.142.245.177": {
-   "query": "60.142.245.177",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "Japan Nation-wide Network of Softbank Corp.",
-   "countryCode": "JP",
-   "city": "Minato-ku",
-   "regionName": "Tokyo"
   },
   "118.241.5.212": {
    "query": "118.241.5.212",
@@ -4850,16 +5020,6 @@
    "city": "Toyama",
    "regionName": "Toyama"
   },
-  "143.189.2.25": {
-   "query": "143.189.2.25",
-   "proxy": false,
-   "hosting": false,
-   "isp": "Sony Network Communications Inc",
-   "org": "Sony Network Communications Inc.",
-   "countryCode": "JP",
-   "city": "Ichikawa",
-   "regionName": "Chiba"
-  },
   "183.76.9.66": {
    "query": "183.76.9.66",
    "proxy": true,
@@ -5390,16 +5550,6 @@
    "city": "Kanazawa",
    "regionName": "Ishikawa"
   },
-  "115.179.168.109": {
-   "query": "115.179.168.109",
-   "proxy": false,
-   "hosting": false,
-   "isp": "ARTERIA Networks Corporation",
-   "org": "Marubeni Access Solutions Inc.",
-   "countryCode": "JP",
-   "city": "Chiyoda City",
-   "regionName": "Tokyo"
-  },
   "60.92.3.220": {
    "query": "60.92.3.220",
    "proxy": true,
@@ -5659,16 +5809,6 @@
    "countryCode": "JP",
    "city": "Komaki",
    "regionName": "Aichi"
-  },
-  "221.44.227.125": {
-   "query": "221.44.227.125",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "SOFTBANK Corp",
-   "countryCode": "JP",
-   "city": "Minato",
-   "regionName": "Tokyo"
   },
   "175.129.84.161": {
    "query": "175.129.84.161",
@@ -5969,176 +6109,6 @@
    "countryCode": "JP",
    "city": "Minato-ku",
    "regionName": "Tokyo"
-  },
-  "202.213.179.104": {
-   "query": "202.213.179.104",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Chupicom Inc.",
-   "org": "Fureai Channel Inc.",
-   "countryCode": "JP",
-   "city": "Hiroshima",
-   "regionName": "Hiroshima"
-  },
-  "60.68.210.254": {
-   "query": "60.68.210.254",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "Japan Nation-wide Network of Softbank Corp.",
-   "countryCode": "JP",
-   "city": "Minato-ku",
-   "regionName": "Tokyo"
-  },
-  "180.5.204.72": {
-   "query": "180.5.204.72",
-   "proxy": false,
-   "hosting": false,
-   "isp": "NTT Communications Corporation",
-   "org": "NTT Communications Corporation",
-   "countryCode": "JP",
-   "city": "Minamiuebaru",
-   "regionName": "Okinawa"
-  },
-  "111.111.5.138": {
-   "query": "111.111.5.138",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Kddi Corporation",
-   "org": "KDDI",
-   "countryCode": "JP",
-   "city": "Sagamiono",
-   "regionName": "Kanagawa"
-  },
-  "133.123.164.14": {
-   "query": "133.123.164.14",
-   "proxy": false,
-   "hosting": false,
-   "isp": "STNet, Incorporated",
-   "org": "Foretune Co., Ltd.",
-   "countryCode": "JP",
-   "city": "Matsuyama",
-   "regionName": "Ehime"
-  },
-  "59.130.108.169": {
-   "query": "59.130.108.169",
-   "proxy": false,
-   "hosting": false,
-   "isp": "KDDI",
-   "org": "DION (KDDI CORPORATION)",
-   "countryCode": "JP",
-   "city": "Nagano",
-   "regionName": "Nagano"
-  },
-  "27.95.227.170": {
-   "query": "27.95.227.170",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Kddi Corporation",
-   "org": "KDDI",
-   "countryCode": "JP",
-   "city": "Shimotsuruma",
-   "regionName": "Kanagawa"
-  },
-  "180.197.120.123": {
-   "query": "180.197.120.123",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Chubu Telecommunications Company, Inc.",
-   "org": "Chubu Telecommunications Co., Inc.",
-   "countryCode": "JP",
-   "city": "Gifu",
-   "regionName": "Gifu"
-  },
-  "158.199.108.129": {
-   "query": "158.199.108.129",
-   "proxy": true,
-   "hosting": false,
-   "isp": "Community Network Center Incorporated.",
-   "org": "",
-   "countryCode": "JP",
-   "city": "Takayama",
-   "regionName": "Gifu"
-  },
-  "126.114.183.30": {
-   "query": "126.114.183.30",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "SOFTBANK Corp",
-   "countryCode": "JP",
-   "city": "Minato",
-   "regionName": "Tokyo"
-  },
-  "116.12.3.7": {
-   "query": "116.12.3.7",
-   "proxy": false,
-   "hosting": false,
-   "isp": "Community Network Center Incorporated.",
-   "org": "Community Network Center Inc.",
-   "countryCode": "JP",
-   "city": "Kasugai",
-   "regionName": "Aichi"
-  },
-  "120.51.69.68": {
-   "query": "120.51.69.68",
-   "proxy": false,
-   "hosting": false,
-   "isp": "ARTERIA Networks Corporation",
-   "org": "ARTERIA Networks Corporation",
-   "countryCode": "JP",
-   "city": "Amagasaki",
-   "regionName": "Hyōgo"
-  },
-  "125.8.100.107": {
-   "query": "125.8.100.107",
-   "proxy": false,
-   "hosting": false,
-   "isp": "JCOM Co",
-   "org": "JCOM Co., Ltd",
-   "countryCode": "JP",
-   "city": "Kyoto",
-   "regionName": "Kyoto"
-  },
-  "180.94.40.147": {
-   "query": "180.94.40.147",
-   "proxy": true,
-   "hosting": false,
-   "isp": "ICC Corporation",
-   "org": "ICC",
-   "countryCode": "JP",
-   "city": "Ichinomiya",
-   "regionName": "Aichi"
-  },
-  "221.34.8.163": {
-   "query": "221.34.8.163",
-   "proxy": true,
-   "hosting": false,
-   "isp": "SoftBank Corp.",
-   "org": "Japan nation-wide Network of SOFTBANK BB Corp.",
-   "countryCode": "JP",
-   "city": "Minato",
-   "regionName": "Tokyo"
-  },
-  "119.83.19.157": {
-   "query": "119.83.19.157",
-   "proxy": true,
-   "hosting": false,
-   "isp": "TOKAI Communications Corporation",
-   "org": "TOKAI",
-   "countryCode": "JP",
-   "city": "Yokohama",
-   "regionName": "Kanagawa"
-  },
-  "125.102.114.50": {
-   "query": "125.102.114.50",
-   "proxy": true,
-   "hosting": false,
-   "isp": "ARTERIA Networks Corporation",
-   "org": "ARTERIA Networks Corp.",
-   "countryCode": "JP",
-   "city": "Fuji",
-   "regionName": "Shizuoka"
   }
  },
  "stability": {
@@ -6430,6 +6400,10 @@
    "passes": 7,
    "last_gen": "2026-12-24 03:10 CST"
   },
+  "180.16.35.7": {
+   "passes": 7,
+   "last_gen": "2026-12-24 04:09 CST"
+  },
   "14.101.210.162": {
    "passes": 6,
    "last_gen": "2026-12-12 14:24 CST"
@@ -6509,10 +6483,6 @@
   "106.139.165.4": {
    "passes": 6,
    "last_gen": "2026-12-23 22:54 CST"
-  },
-  "180.16.35.7": {
-   "passes": 6,
-   "last_gen": "2026-12-23 23:54 CST"
   },
   "118.105.173.63": {
    "passes": 5,
@@ -7126,6 +7096,10 @@
    "passes": 3,
    "last_gen": "2026-12-24 03:40 CST"
   },
+  "180.94.254.30": {
+   "passes": 3,
+   "last_gen": "2026-12-24 04:09 CST"
+  },
   "126.62.85.165": {
    "passes": 2,
    "last_gen": "2026-12-10 11:10 CST"
@@ -7346,10 +7320,6 @@
    "passes": 2,
    "last_gen": "2026-12-18 10:55 CST"
   },
-  "180.94.254.30": {
-   "passes": 2,
-   "last_gen": "2026-12-18 10:55 CST"
-  },
   "115.37.162.127": {
    "passes": 2,
    "last_gen": "2026-12-18 13:55 CST"
@@ -7441,10 +7411,6 @@
   "219.124.62.253": {
    "passes": 2,
    "last_gen": "2026-12-22 09:55 CST"
-  },
-  "124.45.20.20": {
-   "passes": 2,
-   "last_gen": "2026-12-22 10:56 CST"
   },
   "175.177.114.100": {
    "passes": 2,
@@ -7541,6 +7507,10 @@
   "128.28.108.203": {
    "passes": 2,
    "last_gen": "2026-12-24 03:40 CST"
+  },
+  "59.136.199.164": {
+   "passes": 2,
+   "last_gen": "2026-12-24 04:09 CST"
   },
   "150.31.151.237": {
    "passes": 1,
@@ -8402,10 +8372,6 @@
    "passes": 1,
    "last_gen": "2026-12-23 00:54 CST"
   },
-  "59.136.199.164": {
-   "passes": 1,
-   "last_gen": "2026-12-23 02:10 CST"
-  },
   "112.69.175.137": {
    "passes": 1,
    "last_gen": "2026-12-23 02:10 CST"
@@ -8541,6 +8507,10 @@
   "153.137.133.180": {
    "passes": 1,
    "last_gen": "2026-12-24 03:10 CST"
+  },
+  "113.153.86.227": {
+   "passes": 1,
+   "last_gen": "2026-12-24 04:09 CST"
   }
  }
 }
