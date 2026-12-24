@@ -1,152 +1,122 @@
 {
- "generated_at": "2026-12-24 23:25 CST",
+ "generated_at": "2026-12-24 23:55 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 100,
- "jp_pool": 35,
- "tier_a": 7,
+ "union_total": 101,
+ "jp_pool": 31,
+ "tier_a": 4,
  "tier_b": 7,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
    "tier": "A",
-   "ip": "60.150.170.138",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 6,
-   "speed": 72086863,
-   "name": "JP-01 🇯🇵 Minato-ku SoftBank"
+   "ip": "223.219.1.70",
+   "isp": "NTT Communications Corporation",
+   "city": "Yokohama",
+   "ping": 5,
+   "speed": 152348118,
+   "name": "JP-01 🇯🇵 Yokohama NTT Communications"
   },
   {
    "rank": 2,
    "tier": "A",
-   "ip": "126.100.67.22",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 9,
-   "speed": 224273476,
-   "name": "JP-02 🇯🇵 Minato SoftBank"
+   "ip": "124.45.20.20",
+   "isp": "NTT-ME Corporation",
+   "city": "Chiyoda City",
+   "ping": 38,
+   "speed": 13065475,
+   "name": "JP-02 🇯🇵 Chiyoda City NTT-ME"
   },
   {
    "rank": 3,
    "tier": "A",
-   "ip": "114.186.43.219",
-   "isp": "NTT Communications Corporation",
-   "city": "Utsunomiya",
-   "ping": 12,
-   "speed": 46336375,
-   "name": "JP-03 🇯🇵 Utsunomiya NTT Communications"
+   "ip": "221.44.205.161",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 6,
+   "speed": 941994385,
+   "name": "JP-03 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 4,
    "tier": "A",
-   "ip": "153.170.49.78",
+   "ip": "114.183.19.32",
    "isp": "NTT Communications Corporation",
-   "city": "Sapporo",
-   "ping": 24,
-   "speed": 50874865,
-   "name": "JP-04 🇯🇵 Sapporo NTT Communications"
+   "city": "Tokyo",
+   "ping": 9,
+   "speed": 54802200,
+   "name": "JP-04 🇯🇵 Tokyo NTT Communications"
   },
   {
    "rank": 5,
-   "tier": "A",
-   "ip": "220.100.116.143",
-   "isp": "Internet Initiative Japan",
-   "city": "Tokyo",
-   "ping": 7,
-   "speed": 67096961,
-   "name": "JP-05 🇯🇵 Tokyo Internet Initiative"
+   "tier": "B",
+   "ip": "60.104.109.86",
+   "isp": "SoftBank Corp.",
+   "city": "Minato-ku",
+   "ping": 6,
+   "speed": 85488820,
+   "name": "JP-05 🇯🇵 Minato-ku SoftBank"
   },
   {
    "rank": 6,
-   "tier": "A",
-   "ip": "219.54.126.58",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 15,
-   "speed": 578891251,
-   "name": "JP-06 🇯🇵 Minato SoftBank"
+   "tier": "B",
+   "ip": "106.153.16.152",
+   "isp": "Kddi Corporation",
+   "city": "Kanazawa",
+   "ping": 8,
+   "speed": 82662145,
+   "name": "JP-06 🇯🇵 Kanazawa Kddi"
   },
   {
    "rank": 7,
-   "tier": "A",
-   "ip": "60.77.130.119",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 25,
-   "speed": 91886651,
-   "name": "JP-07 🇯🇵 Minato-ku SoftBank"
+   "tier": "B",
+   "ip": "61.7.69.137",
+   "isp": "NetComBB Co., Ltd.",
+   "city": "Kashima",
+   "ping": 28,
+   "speed": 42617451,
+   "name": "JP-07 🇯🇵 Kashima NetComBB"
   },
   {
    "rank": 8,
    "tier": "B",
-   "ip": "103.152.178.63",
-   "isp": "Ayao Takata",
-   "city": "Tottori Shi",
-   "ping": 20,
-   "speed": 31979929,
-   "name": "JP-08 🇯🇵 Tottori Shi Ayao Takata"
+   "ip": "203.133.220.104",
+   "isp": "ITEC HANKYU HANSHIN CO., LTD.",
+   "city": "Amagasaki",
+   "ping": 36,
+   "speed": 76682891,
+   "name": "JP-08 🇯🇵 Amagasaki ITEC HANKYU"
   },
   {
    "rank": 9,
    "tier": "B",
-   "ip": "121.3.173.85",
-   "isp": "Sony Network Communications Inc.",
-   "city": "Ebara",
-   "ping": 2,
-   "speed": 804920084,
-   "name": "JP-09 🇯🇵 Ebara Sony Network"
+   "ip": "133.218.25.217",
+   "isp": "Internet Initiative Japan Inc.",
+   "city": "Gifu",
+   "ping": 44,
+   "speed": 70469307,
+   "name": "JP-09 🇯🇵 Gifu Internet Initiative"
   },
   {
    "rank": 10,
    "tier": "B",
-   "ip": "60.134.20.213",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 6,
-   "speed": 350422361,
-   "name": "JP-10 🇯🇵 Minato-ku SoftBank"
+   "ip": "122.222.94.18",
+   "isp": "ARTERIA Networks Corporation",
+   "city": "Chiyoda City",
+   "ping": 52,
+   "speed": 64930217,
+   "name": "JP-10 🇯🇵 Chiyoda City ARTERIA Networks"
   },
   {
    "rank": 11,
    "tier": "B",
-   "ip": "113.154.67.10",
-   "isp": "DION (KDDI CORPORATION)",
-   "city": "Ichikawa",
-   "ping": 6,
-   "speed": 71376184,
-   "name": "JP-11 🇯🇵 Ichikawa DION KDDI"
-  },
-  {
-   "rank": 12,
-   "tier": "B",
-   "ip": "60.108.9.205",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 7,
-   "speed": 87467889,
-   "name": "JP-12 🇯🇵 Minato-ku SoftBank"
-  },
-  {
-   "rank": 13,
-   "tier": "B",
-   "ip": "126.220.224.22",
-   "isp": "SoftBank Corp.",
-   "city": "Minato",
-   "ping": 15,
-   "speed": 143472724,
-   "name": "JP-13 🇯🇵 Minato SoftBank"
-  },
-  {
-   "rank": 14,
-   "tier": "B",
-   "ip": "138.64.112.97",
-   "isp": "ASAHI Net, Inc.",
-   "city": "Tokyo",
-   "ping": 17,
-   "speed": 24936102,
-   "name": "JP-14 🇯🇵 Tokyo ASAHI Net"
+   "ip": "119.173.41.65",
+   "isp": "JCOM Co., Ltd.",
+   "city": "Funabashi",
+   "ping": 171,
+   "speed": 209201054,
+   "name": "JP-11 🇯🇵 Funabashi JCOM"
   }
  ],
  "purity_cache": {
@@ -7540,6 +7510,14 @@
    "passes": 2,
    "last_gen": "2026-12-24 21:25 CST"
   },
+  "223.219.1.70": {
+   "passes": 2,
+   "last_gen": "2026-12-24 23:55 CST"
+  },
+  "124.45.20.20": {
+   "passes": 2,
+   "last_gen": "2026-12-24 23:55 CST"
+  },
   "150.31.151.237": {
    "passes": 1,
    "last_gen": "2026-12-09 19:51 CST"
@@ -8531,14 +8509,6 @@
   "153.204.142.154": {
    "passes": 1,
    "last_gen": "2026-12-24 21:55 CST"
-  },
-  "223.219.1.70": {
-   "passes": 1,
-   "last_gen": "2026-12-24 22:55 CST"
-  },
-  "124.45.20.20": {
-   "passes": 1,
-   "last_gen": "2026-12-24 22:55 CST"
   },
   "220.100.116.143": {
    "passes": 1,
