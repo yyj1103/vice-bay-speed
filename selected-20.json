@@ -1,162 +1,112 @@
 {
- "generated_at": "2026-12-24 22:26 CST",
+ "generated_at": "2026-12-24 22:55 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 99,
+ "union_total": 100,
  "jp_pool": 31,
- "tier_a": 5,
- "tier_b": 10,
+ "tier_a": 2,
+ "tier_b": 8,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
-   "tier": "A",
-   "ip": "114.183.19.32",
-   "isp": "NTT Communications Corporation",
-   "city": "Tokyo",
-   "ping": 9,
-   "speed": 54802200,
-   "name": "JP-01 🇯🇵 Tokyo NTT Communications"
-  },
-  {
-   "rank": 2,
-   "tier": "A",
-   "ip": "114.178.165.55",
-   "isp": "NTT Communications Corporation",
-   "city": "Tokyo",
-   "ping": 5,
-   "speed": 467359982,
-   "name": "JP-02 🇯🇵 Tokyo NTT Communications"
-  },
-  {
-   "rank": 3,
    "tier": "A",
    "ip": "223.219.1.70",
    "isp": "NTT Communications Corporation",
    "city": "Yokohama",
    "ping": 5,
    "speed": 152348118,
-   "name": "JP-03 🇯🇵 Yokohama NTT Communications"
+   "name": "JP-01 🇯🇵 Yokohama NTT Communications"
   },
   {
-   "rank": 4,
-   "tier": "A",
-   "ip": "222.9.70.155",
-   "isp": "Chubu Telecommunications Company, Inc.",
-   "city": "Nagoya",
-   "ping": 8,
-   "speed": 123650200,
-   "name": "JP-04 🇯🇵 Nagoya Chubu Telecommunications"
-  },
-  {
-   "rank": 5,
+   "rank": 2,
    "tier": "A",
    "ip": "124.45.20.20",
    "isp": "NTT-ME Corporation",
    "city": "Chiyoda City",
    "ping": 38,
    "speed": 13065475,
-   "name": "JP-05 🇯🇵 Chiyoda City NTT-ME"
+   "name": "JP-02 🇯🇵 Chiyoda City NTT-ME"
   },
   {
-   "rank": 6,
-   "tier": "B",
-   "ip": "60.126.0.2",
-   "isp": "SoftBank Corp.",
-   "city": "Minato-ku",
-   "ping": 5,
-   "speed": 277243817,
-   "name": "JP-06 🇯🇵 Minato-ku SoftBank"
-  },
-  {
-   "rank": 7,
+   "rank": 3,
    "tier": "B",
    "ip": "60.104.109.86",
    "isp": "SoftBank Corp.",
    "city": "Minato-ku",
    "ping": 6,
    "speed": 85488820,
-   "name": "JP-07 🇯🇵 Minato-ku SoftBank"
+   "name": "JP-03 🇯🇵 Minato-ku SoftBank"
   },
   {
-   "rank": 8,
+   "rank": 4,
+   "tier": "B",
+   "ip": "126.214.203.87",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 8,
+   "speed": 557135281,
+   "name": "JP-04 🇯🇵 Minato SoftBank"
+  },
+  {
+   "rank": 5,
    "tier": "B",
    "ip": "106.153.16.152",
    "isp": "Kddi Corporation",
    "city": "Kanazawa",
    "ping": 8,
    "speed": 82662145,
-   "name": "JP-08 🇯🇵 Kanazawa Kddi"
+   "name": "JP-05 🇯🇵 Kanazawa Kddi"
   },
   {
-   "rank": 9,
-   "tier": "B",
-   "ip": "133.218.25.217",
-   "isp": "Internet Initiative Japan Inc.",
-   "city": "Gifu",
-   "ping": 17,
-   "speed": 148319208,
-   "name": "JP-09 🇯🇵 Gifu Internet Initiative"
-  },
-  {
-   "rank": 10,
-   "tier": "B",
-   "ip": "203.133.220.104",
-   "isp": "ITEC HANKYU HANSHIN CO., LTD.",
-   "city": "Amagasaki",
-   "ping": 22,
-   "speed": 129102087,
-   "name": "JP-10 🇯🇵 Amagasaki ITEC HANKYU"
-  },
-  {
-   "rank": 11,
+   "rank": 6,
    "tier": "B",
    "ip": "144.91.151.96",
    "isp": "Asahikawa Cable Television Co., Ltd.",
    "city": "Asahikawa",
    "ping": 27,
    "speed": 63534875,
-   "name": "JP-11 🇯🇵 Asahikawa Asahikawa Cable"
+   "name": "JP-06 🇯🇵 Asahikawa Asahikawa Cable"
   },
   {
-   "rank": 12,
+   "rank": 7,
    "tier": "B",
    "ip": "61.7.69.137",
    "isp": "NetComBB Co., Ltd.",
    "city": "Kashima",
    "ping": 28,
    "speed": 42617451,
-   "name": "JP-12 🇯🇵 Kashima NetComBB"
+   "name": "JP-07 🇯🇵 Kashima NetComBB"
   },
   {
-   "rank": 13,
+   "rank": 8,
    "tier": "B",
    "ip": "210.239.247.25",
    "isp": "KDDI Corporation",
    "city": "Sanmu",
    "ping": 31,
    "speed": 79743755,
-   "name": "JP-13 🇯🇵 Sanmu KDDI"
+   "name": "JP-08 🇯🇵 Sanmu KDDI"
   },
   {
-   "rank": 14,
+   "rank": 9,
    "tier": "B",
-   "ip": "119.173.41.65",
-   "isp": "JCOM Co., Ltd.",
-   "city": "Funabashi",
-   "ping": 25,
-   "speed": 186618900,
-   "name": "JP-14 🇯🇵 Funabashi JCOM"
+   "ip": "203.133.220.104",
+   "isp": "ITEC HANKYU HANSHIN CO., LTD.",
+   "city": "Amagasaki",
+   "ping": 36,
+   "speed": 76682891,
+   "name": "JP-09 🇯🇵 Amagasaki ITEC HANKYU"
   },
   {
-   "rank": 15,
+   "rank": 10,
    "tier": "B",
    "ip": "122.222.94.18",
    "isp": "ARTERIA Networks Corporation",
    "city": "Chiyoda City",
-   "ping": 9999,
+   "ping": 52,
    "speed": 64930217,
-   "name": "JP-15 🇯🇵 Chiyoda City ARTERIA Networks"
+   "name": "JP-10 🇯🇵 Chiyoda City ARTERIA Networks"
   }
  ],
  "purity_cache": {
@@ -7166,10 +7116,6 @@
    "passes": 3,
    "last_gen": "2026-12-24 21:25 CST"
   },
-  "114.183.19.32": {
-   "passes": 3,
-   "last_gen": "2026-12-24 22:26 CST"
-  },
   "126.62.85.165": {
    "passes": 2,
    "last_gen": "2026-12-10 11:10 CST"
@@ -8558,9 +8504,13 @@
    "passes": 1,
    "last_gen": "2026-12-24 21:55 CST"
   },
-  "114.178.165.55": {
+  "223.219.1.70": {
    "passes": 1,
-   "last_gen": "2026-12-24 22:26 CST"
+   "last_gen": "2026-12-24 22:55 CST"
+  },
+  "124.45.20.20": {
+   "passes": 1,
+   "last_gen": "2026-12-24 22:55 CST"
   }
  }
 }
