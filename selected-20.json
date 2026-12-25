@@ -1,92 +1,102 @@
 {
- "generated_at": "2026-12-25 09:10 CST",
+ "generated_at": "2026-12-25 09:40 CST",
  "subscription_url": "https://yeqixuan.loc.cc/vpngate-jp-home-20.yaml",
  "fetch_count": 8,
- "union_total": 98,
- "jp_pool": 26,
- "tier_a": 5,
- "tier_b": 3,
+ "union_total": 101,
+ "jp_pool": 30,
+ "tier_a": 4,
+ "tier_b": 5,
  "live_checked": true,
  "nodes": [
   {
    "rank": 1,
    "tier": "A",
-   "ip": "118.16.51.13",
+   "ip": "223.219.1.70",
    "isp": "NTT Communications Corporation",
-   "city": "Hiroshima",
-   "ping": 14,
-   "speed": 395567921,
-   "name": "JP-01 🇯🇵 Hiroshima NTT Communications"
+   "city": "Yokohama",
+   "ping": 5,
+   "speed": 103733590,
+   "name": "JP-01 🇯🇵 Yokohama NTT Communications"
   },
   {
    "rank": 2,
    "tier": "A",
-   "ip": "114.145.87.27",
-   "isp": "NTT Communications Corporation",
-   "city": "Hiroshima",
-   "ping": 10,
-   "speed": 70807142,
-   "name": "JP-02 🇯🇵 Hiroshima NTT Communications"
+   "ip": "219.115.218.14",
+   "isp": "TCCT",
+   "city": "Toyonaka",
+   "ping": 84,
+   "speed": 746973291,
+   "name": "JP-02 🇯🇵 Toyonaka TCCT"
   },
   {
    "rank": 3,
-   "tier": "A",
-   "ip": "115.179.206.241",
-   "isp": "ARTERIA Networks Corporation",
-   "city": "Minaminagasaki",
-   "ping": 14,
-   "speed": 502939489,
-   "name": "JP-03 🇯🇵 Minaminagasaki ARTERIA Networks"
+   "tier": "B",
+   "ip": "58.98.206.102",
+   "isp": "NTT-ME Corporation",
+   "city": "Chiyoda City",
+   "ping": 10,
+   "speed": 71119171,
+   "name": "JP-03 🇯🇵 Chiyoda City NTT-ME"
   },
   {
    "rank": 4,
-   "tier": "A",
-   "ip": "110.2.203.132",
-   "isp": "STNet, Incorporated",
-   "city": "Takamatsu",
-   "ping": 5,
-   "speed": 626250448,
-   "name": "JP-04 🇯🇵 Takamatsu STNet Incorporated"
+   "tier": "B",
+   "ip": "126.227.247.136",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 4,
+   "speed": 739645056,
+   "name": "JP-04 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 5,
    "tier": "A",
-   "ip": "60.37.172.121",
-   "isp": "NTT Communications Corporation",
-   "city": "Funabashi",
-   "ping": 9,
-   "speed": 27990478,
-   "name": "JP-05 🇯🇵 Funabashi NTT Communications"
+   "ip": "39.3.141.120",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 6,
+   "speed": 80705244,
+   "name": "JP-05 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 6,
-   "tier": "B",
-   "ip": "118.156.137.250",
-   "isp": "Kddi Corporation",
-   "city": "Kanamechō",
-   "ping": 3,
-   "speed": 965842539,
-   "name": "JP-06 🇯🇵 Kanamech Kddi"
+   "tier": "A",
+   "ip": "133.32.219.90",
+   "isp": "ARTERIA Networks Corporation",
+   "city": "Tokyo",
+   "ping": 2,
+   "speed": 90803838,
+   "name": "JP-06 🇯🇵 Tokyo ARTERIA Networks"
   },
   {
    "rank": 7,
    "tier": "B",
-   "ip": "144.91.151.96",
-   "isp": "Asahikawa Cable Television Co., Ltd.",
-   "city": "Asahikawa",
-   "ping": 29,
-   "speed": 74055358,
-   "name": "JP-07 🇯🇵 Asahikawa Asahikawa Cable"
+   "ip": "221.49.38.126",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 5,
+   "speed": 69267534,
+   "name": "JP-07 🇯🇵 Minato SoftBank"
   },
   {
    "rank": 8,
    "tier": "B",
-   "ip": "149.54.231.94",
-   "isp": "ITEC HANKYU HANSHIN CO., LTD.",
-   "city": "Amagasaki",
-   "ping": 589,
-   "speed": 121854155,
-   "name": "JP-08 🇯🇵 Amagasaki ITEC HANKYU"
+   "ip": "126.88.122.179",
+   "isp": "SoftBank Corp.",
+   "city": "Minato",
+   "ping": 7,
+   "speed": 398123316,
+   "name": "JP-08 🇯🇵 Minato SoftBank"
+  },
+  {
+   "rank": 9,
+   "tier": "B",
+   "ip": "118.3.156.240",
+   "isp": "NTT Communications Corporation",
+   "city": "Miyazaki",
+   "ping": 25,
+   "speed": 198607385,
+   "name": "JP-09 🇯🇵 Miyazaki NTT Communications"
   }
  ],
  "purity_cache": {
@@ -6176,6 +6186,10 @@
    "passes": 11,
    "last_gen": "2026-12-25 01:11 CST"
   },
+  "58.98.206.102": {
+   "passes": 11,
+   "last_gen": "2026-12-25 09:40 CST"
+  },
   "61.115.150.224": {
    "passes": 10,
    "last_gen": "2026-12-13 19:24 CST"
@@ -6192,10 +6206,6 @@
    "passes": 10,
    "last_gen": "2026-12-22 04:39 CST"
   },
-  "126.208.66.140": {
-   "passes": 10,
-   "last_gen": "2026-12-22 16:25 CST"
-  },
   "131.129.255.200": {
    "passes": 10,
    "last_gen": "2026-12-24 21:25 CST"
@@ -6207,10 +6217,6 @@
   "115.65.187.82": {
    "passes": 10,
    "last_gen": "2026-12-25 03:41 CST"
-  },
-  "58.98.206.102": {
-   "passes": 10,
-   "last_gen": "2026-12-25 06:40 CST"
   },
   "115.38.69.64": {
    "passes": 10,
@@ -6472,6 +6478,10 @@
    "passes": 6,
    "last_gen": "2026-12-25 04:40 CST"
   },
+  "223.219.1.70": {
+   "passes": 6,
+   "last_gen": "2026-12-25 09:40 CST"
+  },
   "118.105.173.63": {
    "passes": 5,
    "last_gen": "2026-12-13 13:54 CST"
@@ -6579,10 +6589,6 @@
   "153.211.4.150": {
    "passes": 5,
    "last_gen": "2026-12-25 04:40 CST"
-  },
-  "223.219.1.70": {
-   "passes": 5,
-   "last_gen": "2026-12-25 08:10 CST"
   },
   "114.145.87.27": {
    "passes": 5,
@@ -7088,6 +7094,10 @@
    "passes": 3,
    "last_gen": "2026-12-25 09:10 CST"
   },
+  "219.115.218.14": {
+   "passes": 3,
+   "last_gen": "2026-12-25 09:40 CST"
+  },
   "126.62.85.165": {
    "passes": 2,
    "last_gen": "2026-12-10 11:10 CST"
@@ -7492,9 +7502,9 @@
    "passes": 2,
    "last_gen": "2026-12-25 07:40 CST"
   },
-  "219.115.218.14": {
+  "126.227.247.136": {
    "passes": 2,
-   "last_gen": "2026-12-25 08:10 CST"
+   "last_gen": "2026-12-25 09:40 CST"
   },
   "150.31.151.237": {
    "passes": 1,
@@ -8276,10 +8286,6 @@
    "passes": 1,
    "last_gen": "2026-12-22 18:54 CST"
   },
-  "126.227.247.136": {
-   "passes": 1,
-   "last_gen": "2026-12-22 19:19 CST"
-  },
   "113.197.45.38": {
    "passes": 1,
    "last_gen": "2026-12-22 20:24 CST"
@@ -8480,10 +8486,6 @@
    "passes": 1,
    "last_gen": "2026-12-25 08:40 CST"
   },
-  "115.179.206.241": {
-   "passes": 1,
-   "last_gen": "2026-12-25 09:10 CST"
-  },
   "110.2.203.132": {
    "passes": 1,
    "last_gen": "2026-12-25 09:10 CST"
@@ -8491,6 +8493,14 @@
   "60.37.172.121": {
    "passes": 1,
    "last_gen": "2026-12-25 09:10 CST"
+  },
+  "39.3.141.120": {
+   "passes": 1,
+   "last_gen": "2026-12-25 09:40 CST"
+  },
+  "133.32.219.90": {
+   "passes": 1,
+   "last_gen": "2026-12-25 09:40 CST"
   }
  }
 }
